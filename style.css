@@ -780,3 +780,5 @@ div.post__a{cursor:default}
 @media (prefers-reduced-motion:reduce){
   .card.is-floating,.cards{transition:none!important}
 }
+
+.work__demo{margin-top:16px;align-self:flex-start}
