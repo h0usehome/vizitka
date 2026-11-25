@@ -721,12 +721,13 @@ div.post__a{cursor:default}
 .form-note{margin:0;color:var(--muted);font-size:13px;line-height:1.4}
 
 /* Слайдер: соседние слайды не выглядывают, на телефоне стрелки под слайдом */
-.slider-viewport{overflow:hidden}
+/* Запас под объёмную тень и смещение кнопки при нажатии. */
+.slider-viewport{overflow:hidden;padding-bottom:36px}
 @media (max-width:640px){
-  .slider-wrapper{padding:0 0 64px}
-  .work{padding:0}
+  .slider-wrapper{padding:0 0 64px;margin-inline:-18px}
+  .work{padding:0 18px}
   .slider-btn{top:auto;bottom:0;transform:none}
-  .prev-btn{left:0}.next-btn{left:52px;right:auto}
+  .prev-btn{left:18px}.next-btn{left:70px;right:auto}
 }
 
 /* ===== Услуги: раскрытие карточки «Подробнее» ===== */
