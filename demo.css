@@ -14,16 +14,6 @@ html{overflow-x:clip}body{overflow-x:clip}.hero{isolation:isolate}.cheese .secti
   max-width: 480px;
   margin-inline: auto;
 }
-.sushi .product-placeholder {
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--line);
-  background: #24221f;
-  color: var(--ink);
-  border-radius: 24px;
-  font-size: clamp(1.5rem, 3vw, 2.5rem);
-  text-align: center;
-}
 .section.split > a:has(> img) {
   display: block;
   min-width: 0;
@@ -31,4 +21,57 @@ html{overflow-x:clip}body{overflow-x:clip}.hero{isolation:isolate}.cheese .secti
 .section.split > a:has(> img):focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 5px;
+}
+
+.detail .detail-grid > div {
+  min-width: 0;
+}
+.detail .detail-heading {
+  font: 700 .85rem/1.35 Arial, sans-serif;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  margin: 24px 0 10px;
+}
+.detail .detail-link {
+  text-decoration: underline;
+}
+.detail .product-caption {
+  text-align: center;
+}
+.detail .product-list {
+  padding-inline-start: 1.3em;
+  color: var(--muted);
+}
+.detail .product-nutrition .filters {
+  margin: 12px 0;
+}
+.detail .nutrition {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.detail .nutrition b {
+  font-variant-numeric: tabular-nums;
+}
+.detail .rows > div > b {
+  max-width: 67%;
+}
+.sushi label[for="set-select"] {
+  display: block;
+  margin-bottom: 6px;
+}
+@media (max-width: 460px) {
+  .detail.sushi h1, .detail.cheese h1 {
+    font-size: clamp(1.9rem, 8.5vw, 2.5rem);
+    overflow-wrap: anywhere;
+  }
+  .detail .product-photo, .cheese.detail .detail-photo {
+    width: min(100%, 300px);
+    margin-inline: auto;
+  }
+  .sushi .item {
+    grid-template-columns: 65px minmax(0, 1fr);
+  }
+  .sushi .item-footer {
+    grid-column: 2;
+    justify-content: space-between;
+  }
 }
