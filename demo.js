@@ -101,5 +101,26 @@ if (board) {
   });
   updateSet();
 }
-if(q('#zone'))q('#zone').onchange=e=>q('#delivery-result').textContent='Бесплатно от '+e.target.value+' р. · меньше суммы: 10 р.';
+const deliveryZone = q('#zone');
+const deliverySubtotal = q('#delivery-subtotal');
+if (deliveryZone && deliverySubtotal) {
+  const updateDelivery = () => {
+    const threshold = Number(deliveryZone.value);
+    const subtotal = deliverySubtotal.valueAsNumber;
+    const result = q('#delivery-result');
+    if (!Number.isFinite(subtotal) || subtotal < 0) {
+      result.textContent = 'Бесплатно от ' + money(threshold) + ' · до этой суммы — 10 р.';
+      return;
+    }
+    if (subtotal >= threshold) {
+      result.textContent = 'Доставка бесплатная · итого ' + money(subtotal);
+    } else {
+      result.textContent = 'Доставка 10 р. · итого ' + money(subtotal + 10) +
+        ' · до бесплатной доставки ' + money(threshold - subtotal);
+    }
+  };
+  deliveryZone.addEventListener('change', updateDelivery);
+  deliverySubtotal.addEventListener('input', updateDelivery);
+  updateDelivery();
+}
 render();

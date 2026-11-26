@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="KANSO — демонстрационный сайт OldTrueCompany" name="description"/><title>KANSO · Демо</title><link href="img/otc.ico" rel="icon" sizes="any"/><link href="demo.css?v=portfolio-2" rel="stylesheet"/><script defer="" src="demo.js?v=portfolio-2"></script></head><body class="sushi" data-store="sushi"><div class="wrap"><header><a class="brand" href="sushi.html">KANSO</a><nav aria-label="Навигация"><a href="#catalog">Меню</a><a href="#set">Свой сет</a><a href="#delivery">Доставка</a><a href="#weekly">Сет недели</a></nav><button class="btn" data-cart="">Корзина · <span data-count="">0</span></button></header><main>
+<html lang="ru"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Sushi Bar — демонстрационный сайт OldTrueCompany" name="description"/><title>Sushi Bar · Демо</title><link href="img/otc.ico" rel="icon" sizes="any"/><link href="demo.css?v=sushi-3" rel="stylesheet"/><script defer="" src="demo.js?v=sushi-3"></script></head><body class="sushi" data-store="sushi"><div class="wrap"><header><a class="brand" href="sushi.html">Sushi Bar</a><nav aria-label="Навигация"><a href="#catalog">Меню</a><a href="#set">Свой сет</a><a href="#delivery">Доставка</a><a href="#serving">Дополнения</a><a href="#weekly">Сет недели</a></nav><button class="btn" data-cart="">Корзина · <span data-count="">0</span></button></header><main>
 <section class="hero sushi-home-hero">
   <div>
     <p class="eyebrow">Суши-бар · Минск</p>
@@ -71,7 +71,7 @@
   </div>
 </section>
 <section class="section split sushi-weekly" id="weekly">
-  <a href="weekly-set.html"><img src="demo-assets/weekly-set-v2.webp" alt="Сет KANSO с четырьмя видами роллов" width="1040" height="1040" loading="lazy"></a>
+  <a href="weekly-set.html"><img src="demo-assets/weekly-set-v2.webp" alt="Сет с четырьмя видами роллов" width="1040" height="1040" loading="lazy"></a>
   <div><h2>Сет недели</h2><p>По четыре кусочка Филадельфии, Калифорнии, Манго-тобико и запечённого ролла. Удобно попробовать все вкусы за один заказ.</p>
   <div class="buttons"><a class="btn accent" href="weekly-set.html">Посмотреть сет · 48 р.</a></div></div>
 </section>
@@ -105,18 +105,57 @@
     </div>
   </div>
 </section>
-<section class="section split sushi-delivery" id="delivery">
-  <div><h2>Доставка и самовывоз</h2><p>Привозим в течение часа. Если хотите забрать заказ сами, приезжайте с 12:00 до 22:30.</p>
-  <label for="zone">Зона доставки</label><select id="zone"><option value="50">Ближняя зона</option><option value="70">Остальной Минск</option></select>
-  <p id="delivery-result" role="status">Бесплатно от 50 р. · меньше суммы: 10 р.</p></div>
-  <img class="round" src="demo-assets/city.webp" alt="Иллюстрация района доставки" loading="lazy">
+<section class="section sushi-delivery" id="delivery" aria-labelledby="delivery-title">
+  <div class="sushi-section-intro">
+    <h2 id="delivery-title">Доставка и самовывоз</h2>
+    <p>Готовим роллы после оформления и упаковываем их отдельно от соусов. Выберите удобный способ получения.</p>
+  </div>
+  <div class="delivery-layout">
+    <article class="delivery-card delivery-card-main">
+      <div class="delivery-card-top"><span class="delivery-label">Доставка по Минску</span><strong class="delivery-time">≈ 60 мин</strong></div>
+      <h3>Привезём к вам</h3>
+      <p>Ежедневно с 12:00 до 22:30. Стоимость зависит от зоны и суммы заказа.</p>
+      <div class="delivery-fields">
+        <label for="zone">Зона<select id="zone"><option value="50">Ближняя зона</option><option value="70">Остальной Минск</option></select></label>
+        <label for="delivery-subtotal">Сумма заказа, р.<input id="delivery-subtotal" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Например, 65"></label>
+      </div>
+      <div class="delivery-result">
+        <span id="delivery-result" role="status">Бесплатно от 50 р. · до этой суммы — 10 р.</span>
+        <small>Введите сумму, чтобы рассчитать стоимость доставки.</small>
+      </div>
+    </article>
+    <article class="delivery-card pickup-card">
+      <div class="delivery-card-top"><span class="delivery-label">Самовывоз</span><strong class="delivery-time">0 р.</strong></div>
+      <h3>Заберите сами</h3>
+      <p>Забрать готовый заказ можно ежедневно с 12:00 до 22:30.</p>
+      <ol class="pickup-steps">
+        <li>Выберите роллы или соберите свой сет.</li>
+        <li>Добавьте блюда в корзину.</li>
+        <li>Выберите удобное время получения при оформлении.</li>
+      </ol>
+      <a class="btn outline" href="#catalog">Выбрать блюда</a>
+    </article>
+  </div>
+  <p class="demo-note delivery-note">Условия примерные. В демонстрационной версии заявки и заказы не отправляются.</p>
 </section>
 <section class="section sushi-serving" id="serving" aria-labelledby="serving-title">
-  <h2 id="serving-title">Что идёт к роллам</h2>
-  <dl>
-    <div><dt>Соевый соус</dt><dd>В отдельном соуснике, чтобы вкус риса и рыбы оставался ярким.</dd></div>
-    <div><dt>Маринованный имбирь</dt><dd>Попробуйте между кусочками разных роллов, чтобы освежить вкус.</dd></div>
-    <div><dt>Васаби</dt><dd>Подаём отдельно, чтобы каждый мог выбрать остроту.</dd></div>
-  </dl>
+  <div class="sushi-section-intro">
+    <div><h2 id="serving-title">Что идёт к роллам</h2><p>Три классических дополнения подаются отдельно, чтобы каждый мог настроить вкус по себе.</p></div>
+    <span class="serving-included">Входит в комплект</span>
+  </div>
+  <div class="serving-grid">
+    <article class="serving-card">
+      <img src="demo-assets/soy-sauce-v3.webp" alt="Соевый соус в керамической пиале" loading="lazy" width="600" height="600">
+      <div class="serving-card-copy"><h3>Соевый соус</h3><p>Солоноватый вкус умами. Слегка обмакните ролл со стороны начинки, чтобы рис не впитал слишком много соуса.</p><span class="serving-meta">Содержит сою и пшеницу</span></div>
+    </article>
+    <article class="serving-card">
+      <img src="demo-assets/pickled-ginger-v3.webp" alt="Лепестки маринованного имбиря" loading="lazy" width="600" height="600">
+      <div class="serving-card-copy"><h3>Маринованный имбирь</h3><p>Освежает рецепторы между разными видами суши и помогает почувствовать вкус следующего кусочка.</p><span class="serving-meta">Кисло-сладкий вкус</span></div>
+    </article>
+    <article class="serving-card">
+      <img src="demo-assets/wasabi-v3.webp" alt="Зелёная паста васаби в пиале" loading="lazy" width="600" height="600">
+      <div class="serving-card-copy"><h3>Васаби</h3><p>Острая паста с ярким ароматом. Добавляйте понемногу непосредственно к роллу или в соевый соус.</p><span class="serving-meta">Острое дополнение</span></div>
+    </article>
+  </div>
 </section>
-</main><footer><a class="brand" href="sushi.html">KANSO</a><p>Демонстрационная концепция · Минск<br/>Цены и условия условные, заказ не отправляется.</p><a href="index.html#works">Все примеры сайта</a></footer></div><dialog id="cart" aria-labelledby="cart-title"><div class="dialog-head"><h2 id="cart-title">Корзина</h2><button aria-label="Закрыть" class="close">×</button></div><div id="cart-items"></div><p><strong>Итого: <span id="total">0 р.</span></strong></p><button class="btn outline" data-clear="">Очистить корзину</button><p class="demo-note">Это демонстрация. Оплата, отправка заказа и передача данных не предусмотрены.</p></dialog><div class="message" hidden="" id="announce" role="status" style="position:fixed;bottom:12px;right:12px;padding:8px;background:var(--bg);z-index:5"></div></body></html>
+</main><footer><a class="brand" href="sushi.html">Sushi Bar</a><p>Демонстрационная концепция · Минск<br/>Цены и условия условные, заказ не отправляется.</p><a href="index.html#works">Все примеры сайта</a></footer></div><dialog id="cart" aria-labelledby="cart-title"><div class="dialog-head"><h2 id="cart-title">Корзина</h2><button aria-label="Закрыть" class="close">×</button></div><div id="cart-items"></div><p><strong>Итого: <span id="total">0 р.</span></strong></p><button class="btn outline" data-clear="">Очистить корзину</button><p class="demo-note">Это демонстрация. Оплата, отправка заказа и передача данных не предусмотрены.</p></dialog><div class="message" hidden="" id="announce" role="status" style="position:fixed;bottom:12px;right:12px;padding:8px;background:var(--bg);z-index:5"></div></body></html>
