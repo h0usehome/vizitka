@@ -39,6 +39,67 @@ qa('.filters').forEach(group => {
   }));
 });
 const buy=q('[data-product]');if(buy){let unit=Number(buy.dataset.base),variant=buy.dataset.default,qty=1;const update=()=>{q('[data-price-output]',buy).textContent=money(unit*qty);if(q('[data-quantity]',buy))q('[data-quantity]',buy).textContent=qty};qa('[data-option]').forEach(b=>b.onclick=()=>{qa('[data-option]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));unit=Number(b.dataset.value);variant=b.dataset.option;if(q('#roses')&&b.dataset.roses)q('#roses').textContent=b.dataset.roses;update()});if(q('[data-minus]',buy)){q('[data-minus]',buy).onclick=()=>{qty=Math.max(1,qty-1);update()};q('[data-plus]',buy).onclick=()=>{qty=Math.min(99,qty+1);update()}}q('[data-buy]',buy).onclick=()=>add(buy.dataset.product,unit,variant,qty,q('#note')?.value.trim()||'');update()}
-const board=q('#setboard');if(board){let selected=[];const select=q('#set-select'),button=q('#set-buy');const draw=()=>{board.replaceChildren();for(let i=0;i<6;i++){const b=el('button',selected[i]?.name||'+');b.type='button';b.setAttribute('aria-label',selected[i]?'Убрать '+selected[i].name:'Добавить выбранный ролл');b.onclick=()=>{if(selected[i])selected.splice(i,1);else if(selected.length<6)selected.push({name:select.selectedOptions[0].textContent,price:Number(select.value)});draw()};board.append(b)}const price=Math.round(selected.reduce((s,i)=>s+i.price,0)*(selected.length>=4?.9:1)*100)/100;button.disabled=selected.length<4;q('#set-info').textContent=selected.length+' из 6 · '+(selected.length>=4?'скидка 10%':(4-selected.length)+' до скидки');button.textContent='Добавить сет · '+money(price);button.onclick=()=>add('Свой сет',price,selected.map(x=>x.name).join(', '));q('#set-add').disabled=selected.length===6};q('#set-add').onclick=()=>{if(selected.length<6)selected.push({name:select.selectedOptions[0].textContent,price:Number(select.value)});draw()};draw()}
+const board = q('#setboard');
+if (board) {
+  const choices = qa('[data-set-product]');
+  const selected = [];
+  const limit = 6;
+  const minimum = 4;
+  const buySet = q('#set-buy');
+  const status = q('#set-info');
+
+  const slots = Array.from({length: limit}, (_, index) => {
+    const tile = el('button', undefined, 'set-slot');
+    tile.type = 'button';
+    tile.addEventListener('click', () => {
+      selected.splice(index, 1);
+      updateSet();
+      (selected[index] ? tile : choices.find(choice => choice.dataset.name === tile.dataset.lastName))?.focus();
+    });
+    board.append(tile);
+    return tile;
+  });
+
+  function setPrice() {
+    const subtotal = selected.reduce((sum, product) => sum + product.price, 0);
+    return Math.round(subtotal * (selected.length >= minimum ? .9 : 1) * 100) / 100;
+  }
+
+  function updateSet() {
+    slots.forEach((tile, index) => {
+      const product = selected[index];
+      tile.replaceChildren();
+      tile.disabled = !product;
+      tile.setAttribute('aria-label', product ? 'Убрать ' + product.name : 'Свободное место');
+      if (!product) return;
+      tile.dataset.lastName = product.name;
+      const image = el('img');
+      image.src = product.image;
+      image.alt = '';
+      tile.append(image, el('span', '×', 'set-remove'));
+    });
+
+    const count = selected.length;
+    choices.forEach(choice => choice.setAttribute('aria-disabled', String(count === limit)));
+    buySet.disabled = count < minimum;
+    buySet.textContent = count >= minimum ? 'В корзину · ' + money(setPrice()) : 'Добавить сет в корзину';
+    status.textContent = count + ' из ' + limit + ' порций · ' + (
+      count >= minimum ? 'скидка 10%' : 'до скидки осталось: ' + (minimum - count)
+    );
+  }
+
+  choices.forEach(choice => choice.addEventListener('click', () => {
+    if (selected.length === limit) return;
+    const {name, price, image} = choice.dataset;
+    selected.push({name, price: Number(price), image});
+    updateSet();
+  }));
+
+  buySet.addEventListener('click', () => {
+    if (selected.length < minimum) return;
+    add('Свой сет', setPrice(), selected.map(product => product.name).join(', '));
+  });
+  updateSet();
+}
 if(q('#zone'))q('#zone').onchange=e=>q('#delivery-result').textContent='Бесплатно от '+e.target.value+' р. · меньше суммы: 10 р.';
 render();
