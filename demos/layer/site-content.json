@@ -1,0 +1,312 @@
+{
+  "categories": [
+    {
+      "id": "slats",
+      "name": "Реечные панели",
+      "image": "assets/products/nordic-oak-interior-wide.webp",
+      "status": "ready",
+      "expectedPath": "assets/categories/slats.webp"
+    },
+    {
+      "id": "3d-panels",
+      "name": "3D-панели",
+      "image": "assets/instagram/soft-wave-detail.webp",
+      "status": "ready",
+      "expectedPath": "assets/categories/3d-panels.webp"
+    },
+    {
+      "id": "plaster",
+      "name": "Декоративная штукатурка",
+      "image": "assets/hero/plaster-lounge.webp",
+      "status": "ready",
+      "expectedPath": "assets/categories/plaster.webp"
+    },
+    {
+      "id": "wallpaper",
+      "name": "Обои и фрески",
+      "image": "assets/hero/wallpaper-dining.webp",
+      "status": "ready",
+      "expectedPath": "assets/categories/wallpaper.webp"
+    },
+    {
+      "id": "stone",
+      "name": "Камень и плитка",
+      "image": "assets/instagram/travertine-living.webp",
+      "status": "ready",
+      "expectedPath": "assets/categories/stone.webp"
+    },
+    {
+      "id": "mouldings",
+      "name": "Молдинги и декор",
+      "image": "assets/instagram/mouldings-living.webp",
+      "status": "ready",
+      "expectedPath": "assets/categories/mouldings.webp"
+    }
+  ],
+  "hero": [
+    {
+      "title": "Реечные панели для вашего интерьера",
+      "image": "assets/hero/oak-living.webp",
+      "target": "#catalog",
+      "categoryId": "slats",
+      "cta": "Смотреть панели",
+      "mobileImage": "assets/hero/oak-living-mobile.webp",
+      "description": "Натуральный рисунок дерева и мягкий вертикальный ритм.",
+      "label": "Реечные панели"
+    },
+    {
+      "title": "Стены с характером",
+      "image": "assets/hero/wallpaper-dining.webp",
+      "target": "#catalog",
+      "categoryId": "wallpaper",
+      "cta": "Смотреть обои",
+      "mobileImage": "assets/hero/wallpaper-dining-mobile.webp",
+      "description": "Фрески и обои, которые задают настроение комнате.",
+      "label": "Обои и фрески"
+    },
+    {
+      "title": "Фактура, которую хочется трогать",
+      "image": "assets/hero/plaster-lounge.webp",
+      "target": "#catalog",
+      "categoryId": "plaster",
+      "cta": "Смотреть штукатурку",
+      "mobileImage": "assets/hero/plaster-lounge-mobile.webp",
+      "description": "Минеральные поверхности с мягкой глубиной цвета.",
+      "label": "Декоративная штукатурка"
+    },
+    {
+      "title": "Дизайн и монтаж под ключ",
+      "image": "assets/hero/design-installation.webp",
+      "target": "#services",
+      "cta": "Наши услуги",
+      "mobileImage": "assets/hero/design-installation-mobile.webp",
+      "description": "От выбора материала и раскладки до монтажа.",
+      "label": "Дизайн и монтаж"
+    }
+  ],
+  "instagram": [
+    {
+      "id": "oak-living",
+      "image": "assets/instagram/oak-living.webp",
+      "caption": "Дуб и естественный свет"
+    },
+    {
+      "id": "plaster-bedroom",
+      "image": "assets/instagram/plaster-bedroom.webp",
+      "caption": "Мягкая фактура в спальне"
+    },
+    {
+      "id": "travertine-living",
+      "image": "assets/instagram/travertine-living.webp",
+      "caption": "Камень в тёплой гамме"
+    },
+    {
+      "id": "soft-wave-detail",
+      "image": "assets/instagram/soft-wave-detail.webp",
+      "caption": "Свет и рельеф"
+    },
+    {
+      "id": "materials-moodboard",
+      "image": "assets/instagram/materials-moodboard.webp",
+      "caption": "Палитра материалов"
+    },
+    {
+      "id": "mouldings-living",
+      "image": "assets/instagram/mouldings-living.webp",
+      "caption": "Современная классика"
+    }
+  ],
+  "comparison": [
+    {
+      "id": "living",
+      "name": "Гостиная",
+      "before": {
+        "path": "assets/comparison/living-before.webp",
+        "expectedPath": "assets/comparison/living-before.webp",
+        "status": "ready"
+      },
+      "options": [
+        {
+          "id": "slats",
+          "name": "Реечные панели",
+          "productId": "nordic-oak",
+          "after": {
+            "path": "assets/comparison/living-after-slats.webp",
+            "expectedPath": "assets/comparison/living-after-slats.webp",
+            "status": "ready"
+          }
+        },
+        {
+          "id": "stone",
+          "name": "Камень",
+          "productId": "grey-stone",
+          "after": {
+            "path": "assets/comparison/living-after-stone.webp",
+            "expectedPath": "assets/comparison/living-after-stone.webp",
+            "status": "ready"
+          }
+        }
+      ],
+      "note": "Сгенерированная визуализация отделки."
+    },
+    {
+      "id": "bedroom",
+      "name": "Спальня",
+      "before": {
+        "path": "assets/comparison/bedroom-before.webp",
+        "expectedPath": "assets/comparison/bedroom-before.webp",
+        "status": "ready"
+      },
+      "options": [
+        {
+          "id": "plaster",
+          "name": "Штукатурка",
+          "productId": "sand",
+          "after": {
+            "path": "assets/comparison/bedroom-after-plaster.webp",
+            "expectedPath": "assets/comparison/bedroom-after-plaster.webp",
+            "status": "ready"
+          }
+        },
+        {
+          "id": "wallpaper",
+          "name": "Обои",
+          "productId": "pearl",
+          "after": {
+            "path": "assets/comparison/bedroom-after-wallpaper.webp",
+            "expectedPath": "assets/comparison/bedroom-after-wallpaper.webp",
+            "status": "ready"
+          }
+        }
+      ],
+      "note": "Сгенерированная визуализация отделки."
+    },
+    {
+      "id": "hall",
+      "name": "Прихожая",
+      "before": {
+        "path": "assets/comparison/hall-before.webp",
+        "expectedPath": "assets/comparison/hall-before.webp",
+        "status": "ready"
+      },
+      "options": [
+        {
+          "id": "3d-panels",
+          "name": "3D-панели",
+          "productId": "soft-wave",
+          "after": {
+            "path": "assets/comparison/hall-after-3d-panels.webp",
+            "expectedPath": "assets/comparison/hall-after-3d-panels.webp",
+            "status": "ready"
+          }
+        },
+        {
+          "id": "mouldings",
+          "name": "Молдинги",
+          "productId": "classic",
+          "after": {
+            "path": "assets/comparison/hall-after-mouldings.webp",
+            "expectedPath": "assets/comparison/hall-after-mouldings.webp",
+            "status": "ready"
+          }
+        }
+      ],
+      "note": "Сгенерированная визуализация отделки."
+    }
+  ],
+  "interiors": [
+    {
+      "id": "living",
+      "name": "Гостиная",
+      "image": {
+        "path": "assets/interiors/living.webp",
+        "expectedPath": "assets/interiors/living.webp",
+        "status": "ready"
+      },
+      "hotspots": [
+        {
+          "productId": "nordic-oak",
+          "xPercent": 72,
+          "yPercent": 35,
+          "status": "ready"
+        },
+        {
+          "productId": "grey-stone",
+          "xPercent": 34,
+          "yPercent": 34,
+          "status": "ready"
+        }
+      ],
+      "note": "Сгенерированная визуализация интерьера."
+    },
+    {
+      "id": "bedroom",
+      "name": "Спальня",
+      "image": {
+        "path": "assets/interiors/bedroom.webp",
+        "expectedPath": "assets/interiors/bedroom.webp",
+        "status": "ready"
+      },
+      "hotspots": [
+        {
+          "productId": "sand",
+          "xPercent": 34,
+          "yPercent": 35,
+          "status": "ready"
+        },
+        {
+          "productId": "pearl",
+          "xPercent": 73,
+          "yPercent": 34,
+          "status": "ready"
+        }
+      ],
+      "note": "Сгенерированная визуализация интерьера."
+    },
+    {
+      "id": "hall",
+      "name": "Прихожая",
+      "image": {
+        "path": "assets/interiors/hall.webp",
+        "expectedPath": "assets/interiors/hall.webp",
+        "status": "ready"
+      },
+      "hotspots": [
+        {
+          "productId": "soft-wave",
+          "xPercent": 73,
+          "yPercent": 35,
+          "status": "ready"
+        },
+        {
+          "productId": "classic",
+          "xPercent": 36,
+          "yPercent": 34,
+          "status": "ready"
+        }
+      ],
+      "note": "Сгенерированная визуализация интерьера."
+    }
+  ],
+  "placeholderPolicy": "Сгенерированные изображения отделок используются как визуализации. Поле expectedPath задаёт путь изображения для соответствующей позиции.",
+  "services": [
+    {
+      "icon": "layers",
+      "title": "Подбор покрытий",
+      "description": "Соберите палитру фактур и оттенков под свет, назначение и стиль комнаты.",
+      "cta": "Подобрать материал"
+    },
+    {
+      "icon": "ruler",
+      "title": "Монтаж",
+      "description": "Продумайте подготовку стен, стыки и раскладку материала до начала работы.",
+      "cta": "Обсудить монтаж"
+    },
+    {
+      "icon": "plan",
+      "title": "Помощь дизайнера",
+      "description": "Подберите акцентную стену и проверьте, как отделка сочетается с мебелью и освещением.",
+      "cta": "Задать вопрос"
+    }
+  ]
+}

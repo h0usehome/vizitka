@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LAYER. — Настенные покрытия и фактуры | OldTrueCompany</title>
+  <meta name="description" content="LAYER. — демонстрационный магазин настенных покрытий. Изучите фактуры, примерьте отделку к комнате и рассчитайте количество материала.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_BY">
+  <meta property="og:site_name" content="LAYER.">
+  <meta property="og:title" content="LAYER. — Настенные покрытия и фактуры">
+  <meta property="og:description" content="Каталог настенных покрытий, сравнение отделок и расчёт материалов. Демонстрационный проект OldTrueCompany.">
+  <meta property="og:url" content="https://h0usehome.github.io/vizitka/demos/layer/">
+  <meta property="og:image" content="https://h0usehome.github.io/vizitka/demos/layer/assets/hero/share.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Светлая гостиная с дубовыми рейками">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/hero/oak-living.webp" as="image" media="(min-width: 641px)">
+  <link rel="preload" href="assets/hero/oak-living-mobile.webp" as="image" media="(max-width: 640px)">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#catalog">К каталогу</a>
+  <div class="utility">
+    <div class="shell utility-inner">
+      <a class="portfolio-link" href="../../index.html#works">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6-6 6 6 6M4 12h16"/></svg>
+        Портфолио OldTrueCompany
+      </a>
+      <span>Демонстрационный магазин</span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="LAYER., на главную">LAYER<span>.</span></a>
+      <nav id="main-nav" class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#interiors">Интерьеры</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="search-trigger" id="search-trigger" aria-label="Поиск по каталогу">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+          <span>Поиск</span>
+        </button>
+        <button type="button" class="circle-button menu-toggle" id="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Коллекции и услуги" aria-roledescription="карусель">
+      <div class="hero-photos" id="hero-photos"></div>
+      <div class="hero-shade"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy" id="hero-copy" aria-live="off">
+          <p class="eyebrow" id="hero-label">Настенные покрытия</p>
+          <h1 id="hero-title">Реечные панели для вашего интерьера</h1>
+          <p class="hero-description" id="hero-description"></p>
+          <a class="button button-light" id="hero-cta" href="#catalog">Смотреть панели</a>
+        </div>
+        <div class="hero-tools" id="hero-tools" hidden>
+          <div class="hero-dots" id="hero-dots" role="group" aria-label="Выбор слайда"></div>
+          <div class="hero-buttons">
+            <button type="button" class="circle-button" id="hero-prev" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+            <button type="button" class="circle-button" id="hero-next" aria-label="Следующий слайд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+            <button type="button" class="circle-button" id="hero-pause" aria-label="Приостановить автопоказ" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12m6-12v12"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <noscript><p class="shell page-error">Включите JavaScript, чтобы пользоваться каталогом и калькулятором.</p></noscript>
+    <p class="shell page-error" id="load-error" role="alert" hidden></p>
+
+    <section class="shell section categories" id="categories" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <h2 id="categories-title">Коллекции</h2>
+        <p>От ритма деревянных реек до тонкого рельефа штукатурки.</p>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+
+    <section class="shell section catalog" id="catalog" tabindex="-1" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <h2 id="catalog-title">Каталог покрытий</h2>
+        <p>Выберите фактуру, сравните оттенки и откройте материал крупным планом. Изображения сгенерированы для демонстрации отделок.</p>
+      </div>
+      <form id="filters" class="filters" autocomplete="off">
+        <label class="filter-search">Поиск
+          <span class="search-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+            <input id="catalog-search" name="query" type="search" placeholder="Название или фактура">
+          </span>
+        </label>
+        <label>Категория<select name="category" id="filter-category"><option value="">Все категории</option></select></label>
+        <label>Цвет<select name="color" id="filter-color"><option value="">Все цвета</option></select></label>
+        <label>Назначение<select name="usage" id="filter-usage"><option value="">Все помещения</option></select></label>
+        <label>Единица цены<select name="unit" id="filter-unit"><option value="">Все единицы</option></select></label>
+        <label>Цена до
+          <input id="filter-price" name="price" inputmode="decimal" placeholder="Выберите единицу" disabled aria-describedby="price-error">
+        </label>
+      </form>
+      <p id="price-error" class="field-error" role="status" hidden></p>
+      <div class="filter-summary"><p id="catalog-count" role="status"></p><button class="text-button" id="filter-reset" type="button" hidden>Сбросить фильтры</button></div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="empty-state" id="catalog-empty" hidden>
+        <p>По этим условиям покрытий нет.</p>
+        <button type="button" class="button button-outline" id="empty-reset">Сбросить фильтры</button>
+      </div>
+    </section>
+
+    <section class="scene-section section" id="comparison" aria-labelledby="comparison-title">
+      <div class="shell scene-layout">
+        <div class="scene-copy">
+          <h2 id="comparison-title">До и после</h2>
+          <p>Перетащите разделитель на фото, чтобы сравнить комнату до и после отделки.</p>
+          <div class="scene-controls">
+            <div>
+              <p class="control-label" id="compare-rooms-label">Комната</p>
+              <div class="pills" id="compare-rooms" role="group" aria-labelledby="compare-rooms-label"></div>
+            </div>
+            <div>
+              <p class="control-label" id="compare-finishes-label">Отделка</p>
+              <div class="pills" id="compare-finishes" role="group" aria-labelledby="compare-finishes-label"></div>
+            </div>
+          </div>
+          <p class="scene-note" id="compare-note">Схематичная демонстрация, фото готовятся.</p>
+        </div>
+        <div class="scene-frame compare-frame" id="compare-frame">
+          <img id="compare-before" alt="" loading="lazy" draggable="false">
+          <img id="compare-after" class="compare-after" alt="" loading="lazy" draggable="false">
+          <span class="frame-tag frame-before">До</span>
+          <span class="frame-tag frame-after">После</span>
+          <input id="compare-range" class="compare-range" type="range" min="0" max="100" value="50" aria-label="Положение разделителя до и после">
+          <div class="compare-divider" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m9 7-5 5 5 5m6-10 5 5-5 5"/></svg></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="interiors" aria-labelledby="interiors-title">
+      <div class="section-heading">
+        <div><h2 id="interiors-title">Повторите этот интерьер</h2><p>Нажмите на точку, чтобы открыть материал.</p></div>
+        <div class="pills" id="interior-rooms" role="group" aria-label="Выбор интерьера"></div>
+      </div>
+      <div class="interior-layout">
+        <div>
+          <div class="scene-frame interior-frame" id="interior-frame"><img id="interior-image" alt="" loading="lazy"><div id="interior-points"></div></div>
+          <p class="scene-note" id="interior-note">Схема интерьера, фото готовится.</p>
+        </div>
+        <div id="interior-products" class="interior-products" aria-label="Материалы интерьера"></div>
+      </div>
+    </section>
+
+    <section class="shell section calculator-section" id="calculator" aria-labelledby="calculator-title">
+      <div class="calculator-banner">
+        <div>
+          <h2 id="calculator-title">Сколько материала нужно?</h2>
+          <p>Введите размеры и запас. Калькулятор учтёт расход, фасовку, размер рулона или длину планки.</p>
+          <button class="button button-light" id="open-calculator" type="button">Открыть калькулятор</button>
+        </div>
+        <img src="assets/instagram/materials-moodboard.webp" width="850" height="850" loading="lazy" alt="Образцы реек, камня и рельефных покрытий">
+      </div>
+    </section>
+
+    <section class="shell section" id="services" aria-labelledby="services-title">
+      <div class="section-heading"><h2 id="services-title">Услуги</h2><p>От первых образцов до готовой стены.</p></div>
+      <div class="service-grid" id="service-grid"></div>
+    </section>
+
+    <section class="instagram section" id="instagram" aria-labelledby="instagram-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div><h2 id="instagram-title">Вдохновение в Instagram</h2><p>Демонстрационная лента LAYER.</p></div>
+          <div class="rail-controls">
+            <button type="button" class="circle-button" id="ig-prev" aria-label="Предыдущие кадры"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+            <button type="button" class="circle-button" id="ig-next" aria-label="Следующие кадры"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div id="instagram-rail" class="instagram-rail" tabindex="0" aria-label="Шесть интерьерных кадров"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="shell footer-inner">
+      <div>
+        <a class="brand" href="#top" aria-label="LAYER., к началу страницы">LAYER<span>.</span></a>
+        <p>Настенные покрытия и фактуры</p>
+      </div>
+      <nav aria-label="Навигация в подвале">
+        <a href="#catalog">Каталог</a><a href="#interiors">Интерьеры</a><a href="#calculator">Калькулятор</a><a href="#services">Услуги</a>
+      </nav>
+      <div class="footer-contacts">
+        <p>Контакты — демонстрационные</p>
+        <a href="../../index.html#works">Вернуться к портфолио</a>
+      </div>
+    </div>
+    <div class="shell footer-bottom"><span>© 2026 LAYER.</span><span>Демонстрационный проект OldTrueCompany</span></div>
+  </footer>
+
+  <dialog id="dialog" class="dialog" aria-modal="true" aria-labelledby="dialog-title">
+    <button type="button" class="circle-button dialog-close" id="dialog-close" aria-label="Закрыть окно">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>

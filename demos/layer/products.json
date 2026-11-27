@@ -1,0 +1,738 @@
+{
+  "currency": "BYN",
+  "locale": "ru-BY",
+  "demo": true,
+  "products": [
+    {
+      "id": "dark-walnut",
+      "categoryId": "slats",
+      "name": "Dark Walnut",
+      "priceBYN": 99,
+      "unit": "m2",
+      "demo": true,
+      "description": "Тёмный орех с выразительным вертикальным ритмом.",
+      "colors": [
+        {
+          "name": "Тёмный орех",
+          "hex": "#523a2c"
+        },
+        {
+          "name": "Каштан",
+          "hex": "#765341"
+        },
+        {
+          "name": "Графит",
+          "hex": "#393633"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Кабинет"
+      ],
+      "specifications": {
+        "Материал": "МДФ/шпон (демо)",
+        "Размер панели": "2700 × 600 мм",
+        "Толщина": "21 мм"
+      },
+      "calculation": {
+        "type": "area",
+        "packAreaM2": 1.62
+      },
+      "images": {
+        "interior": {
+          "path": "assets/products/dark-walnut-interior.webp",
+          "expectedPath": "assets/products/dark-walnut-interior.webp",
+          "status": "ready",
+          "alt": "Dark Walnut — интерьер"
+        },
+        "texture": {
+          "path": "assets/products/dark-walnut-texture.webp",
+          "expectedPath": "assets/products/dark-walnut-texture.webp",
+          "status": "ready",
+          "alt": "Ореховые рейки крупным планом"
+        },
+        "additional": [
+          "assets/products/dark-walnut-interior-wide.webp",
+          {
+            "path": "assets/products/dark-walnut-sample.webp",
+            "alt": "Образец ореховой панели",
+            "status": "illustrative"
+          },
+          {
+            "path": "assets/products/dark-walnut-interior-alt.webp",
+            "status": "ready",
+            "alt": "Dark Walnut — другой интерьер"
+          }
+        ]
+      },
+      "unitLabel": "м²",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "nordic-oak",
+      "categoryId": "slats",
+      "name": "Nordic Oak",
+      "priceBYN": 89,
+      "unit": "m2",
+      "demo": true,
+      "description": "Тёплый натуральный дуб для спокойного светлого интерьера.",
+      "colors": [
+        {
+          "name": "Дуб",
+          "hex": "#b68b58"
+        },
+        {
+          "name": "Светлый дуб",
+          "hex": "#d8bd98"
+        },
+        {
+          "name": "Медовый",
+          "hex": "#a97743"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Кабинет"
+      ],
+      "specifications": {
+        "Материал": "МДФ/шпон (демо)",
+        "Размер панели": "2700 × 600 мм",
+        "Толщина": "21 мм"
+      },
+      "calculation": {
+        "type": "area",
+        "packAreaM2": 1.62
+      },
+      "images": {
+        "interior": {
+          "path": "assets/products/nordic-oak-interior.webp",
+          "expectedPath": "assets/products/nordic-oak-interior.webp",
+          "status": "ready",
+          "alt": "Nordic Oak — интерьер"
+        },
+        "texture": {
+          "path": "assets/products/nordic-oak-texture.webp",
+          "expectedPath": "assets/products/nordic-oak-texture.webp",
+          "status": "ready",
+          "alt": "Вертикальные дубовые рейки и тёмные зазоры"
+        },
+        "additional": [
+          "assets/products/nordic-oak-interior-wide.webp",
+          {
+            "path": "assets/products/nordic-oak-sample.webp",
+            "alt": "Дубовые рейки на чёрном войлоке",
+            "status": "ready"
+          },
+          {
+            "path": "assets/products/nordic-oak-interior-alt.webp",
+            "status": "ready",
+            "alt": "Nordic Oak — другой интерьер"
+          }
+        ]
+      },
+      "unitLabel": "м²",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "geometry",
+      "categoryId": "3d-panels",
+      "name": "Geometry",
+      "priceBYN": 75,
+      "unit": "m2",
+      "demo": true,
+      "description": "Геометрический рельеф для акцентной стены.",
+      "colors": [
+        {
+          "name": "Молочный",
+          "hex": "#f2eee6"
+        },
+        {
+          "name": "Песочный",
+          "hex": "#d8c9b2"
+        },
+        {
+          "name": "Серый",
+          "hex": "#a9a8a2"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Прихожая"
+      ],
+      "specifications": {
+        "Материал": "Гипс (демо)",
+        "Размер панели": "500 × 500 мм",
+        "Комплект": "4 панели"
+      },
+      "calculation": {
+        "type": "area",
+        "packAreaM2": 1.0
+      },
+      "images": {
+        "interior": {
+          "path": "assets/products/geometry-interior.webp",
+          "expectedPath": "assets/products/geometry-interior.webp",
+          "status": "ready",
+          "alt": "Стена из объёмных белых панелей с рельефными сотами"
+        },
+        "texture": {
+          "path": "assets/products/geometry-texture.webp",
+          "expectedPath": "assets/products/geometry-texture.webp",
+          "status": "ready",
+          "alt": "Образец белой панели с рельефными сотами"
+        },
+        "additional": []
+      },
+      "unitLabel": "м²",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "soft-wave",
+      "categoryId": "3d-panels",
+      "name": "Soft Wave",
+      "priceBYN": 85,
+      "unit": "m2",
+      "demo": true,
+      "description": "Мягкий волнообразный рельеф с выразительной светотенью.",
+      "colors": [
+        {
+          "name": "Слоновая кость",
+          "hex": "#eee5d5"
+        },
+        {
+          "name": "Бежевый",
+          "hex": "#c9b9a1"
+        },
+        {
+          "name": "Светло-серый",
+          "hex": "#c3c4bf"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Прихожая"
+      ],
+      "specifications": {
+        "Материал": "Гипс (демо)",
+        "Размер панели": "600 × 600 мм",
+        "Комплект": "4 панели"
+      },
+      "calculation": {
+        "type": "area",
+        "packAreaM2": 1.44
+      },
+      "images": {
+        "interior": {
+          "path": "assets/comparison/hall-after-3d-panels.webp",
+          "expectedPath": "assets/comparison/hall-after-3d-panels.webp",
+          "status": "ready",
+          "alt": "Прихожая со светлыми волнообразными 3D-панелями"
+        },
+        "texture": {
+          "path": "assets/products/soft-wave-texture.webp",
+          "expectedPath": "assets/products/soft-wave-texture.webp",
+          "status": "ready",
+          "alt": "Светлый волнообразный рельеф 3D-панели крупным планом"
+        },
+        "additional": []
+      },
+      "unitLabel": "м²",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "sand",
+      "categoryId": "plaster",
+      "name": "Sand",
+      "priceBYN": 65,
+      "unit": "kg",
+      "demo": true,
+      "description": "Тонкая песочная фактура в тёплой натуральной гамме.",
+      "colors": [
+        {
+          "name": "Песок",
+          "hex": "#d3c0a2"
+        },
+        {
+          "name": "Кремовый",
+          "hex": "#e7dece"
+        },
+        {
+          "name": "Тауп",
+          "hex": "#a99b8b"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Прихожая"
+      ],
+      "specifications": {
+        "Тип": "Декоративная штукатурка (демо)",
+        "Расход": "0,8 кг/м²",
+        "Фасовка": "5 кг"
+      },
+      "calculation": {
+        "type": "mass",
+        "consumptionKgM2": 0.8,
+        "packKg": 5
+      },
+      "images": {
+        "interior": {
+          "path": "assets/comparison/bedroom-after-plaster.webp",
+          "expectedPath": "assets/comparison/bedroom-after-plaster.webp",
+          "status": "ready",
+          "alt": "Спальня с песочной минеральной штукатуркой"
+        },
+        "texture": {
+          "path": "assets/products/sand-texture.webp",
+          "expectedPath": "assets/products/sand-texture.webp",
+          "status": "ready",
+          "alt": "Песчаная штукатурка крупным планом"
+        },
+        "additional": [
+          {
+            "path": "assets/products/sand-sample.webp",
+            "alt": "Вариант бежевой штукатурки",
+            "status": "illustrative"
+          }
+        ]
+      },
+      "unitLabel": "кг",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "metallic",
+      "categoryId": "plaster",
+      "name": "Metallic",
+      "priceBYN": 85,
+      "unit": "kg",
+      "demo": true,
+      "description": "Деликатный металлический эффект для акцентной отделки.",
+      "colors": [
+        {
+          "name": "Серебро",
+          "hex": "#b6b8b5"
+        },
+        {
+          "name": "Бронза",
+          "hex": "#a48967"
+        },
+        {
+          "name": "Графит",
+          "hex": "#636567"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Прихожая"
+      ],
+      "specifications": {
+        "Тип": "Декоративная штукатурка (демо)",
+        "Расход": "0,65 кг/м²",
+        "Фасовка": "3 кг"
+      },
+      "calculation": {
+        "type": "mass",
+        "consumptionKgM2": 0.65,
+        "packKg": 3
+      },
+      "images": {
+        "interior": {
+          "path": "assets/products/metallic-interior.webp",
+          "expectedPath": "assets/products/metallic-interior.webp",
+          "status": "ready",
+          "alt": "Акцентная стена с серебристой декоративной штукатуркой"
+        },
+        "texture": {
+          "path": "assets/products/metallic-texture.webp",
+          "expectedPath": "assets/products/metallic-texture.webp",
+          "status": "ready",
+          "alt": "Серебристая декоративная штукатурка"
+        },
+        "additional": [
+          {
+            "path": "assets/products/metallic-swirl.webp",
+            "alt": "Серебристая штукатурка с круговым рисунком",
+            "status": "illustrative"
+          }
+        ]
+      },
+      "unitLabel": "кг",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "graphite",
+      "categoryId": "wallpaper",
+      "name": "Graphite",
+      "priceBYN": 95,
+      "unit": "roll",
+      "demo": true,
+      "description": "Глубокий графитовый оттенок с декоративной фактурой.",
+      "colors": [
+        {
+          "name": "Графит",
+          "hex": "#55544e"
+        },
+        {
+          "name": "Дымчатый",
+          "hex": "#84847e"
+        },
+        {
+          "name": "Серый",
+          "hex": "#b2b0aa"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Кабинет"
+      ],
+      "specifications": {
+        "Основа": "Флизелин (демо)",
+        "Рулон": "1,06 × 10,05 м",
+        "Раппорт": "0,32 м, прямой"
+      },
+      "calculation": {
+        "type": "roll",
+        "rollWidthM": 1.06,
+        "rollLengthM": 10.05,
+        "repeatM": 0.32,
+        "trimM": 0.1
+      },
+      "images": {
+        "interior": {
+          "path": "assets/products/graphite-interior-v2.webp",
+          "expectedPath": "assets/products/graphite-interior-v2.webp",
+          "status": "ready",
+          "alt": "Кабинет с графитовыми обоями и низким креслом"
+        },
+        "texture": {
+          "path": "assets/products/graphite-texture-v2.webp",
+          "expectedPath": "assets/products/graphite-texture-v2.webp",
+          "status": "ready",
+          "alt": "Рулон графитовых обоев с дымчатым рисунком"
+        },
+        "additional": []
+      },
+      "unitLabel": "рулон",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "pearl",
+      "categoryId": "wallpaper",
+      "name": "Pearl",
+      "priceBYN": 110,
+      "unit": "roll",
+      "demo": true,
+      "description": "Мягкий перламутровый оттенок для светлых стен.",
+      "colors": [
+        {
+          "name": "Жемчуг",
+          "hex": "#e5ded2"
+        },
+        {
+          "name": "Лён",
+          "hex": "#cdbfae"
+        },
+        {
+          "name": "Бежевый",
+          "hex": "#b9aa94"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Кабинет"
+      ],
+      "specifications": {
+        "Основа": "Флизелин (демо)",
+        "Рулон": "1,06 × 10,05 м",
+        "Раппорт": "0,64 м, прямой"
+      },
+      "calculation": {
+        "type": "roll",
+        "rollWidthM": 1.06,
+        "rollLengthM": 10.05,
+        "repeatM": 0.64,
+        "trimM": 0.1
+      },
+      "images": {
+        "interior": {
+          "path": "assets/products/pearl-interior-v2.webp",
+          "expectedPath": "assets/products/pearl-interior-v2.webp",
+          "status": "ready",
+          "alt": "Спальня со светлыми перламутровыми обоями с волнистым рисунком"
+        },
+        "texture": {
+          "path": "assets/products/pearl-texture.webp",
+          "expectedPath": "assets/products/pearl-texture.webp",
+          "status": "ready",
+          "alt": "Светлый рулон обоев с перламутровым узором"
+        },
+        "additional": [
+          {
+            "path": "assets/comparison/bedroom-after-wallpaper.webp",
+            "status": "ready",
+            "alt": "Перламутровые обои в спальне на общем плане"
+          }
+        ]
+      },
+      "unitLabel": "рулон",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "grey-stone",
+      "categoryId": "stone",
+      "name": "Grey Stone",
+      "priceBYN": 79,
+      "unit": "m2",
+      "demo": true,
+      "description": "Серо-каменная облицовка с натуральным слоистым рисунком.",
+      "colors": [
+        {
+          "name": "Серый",
+          "hex": "#999b98"
+        },
+        {
+          "name": "Графит",
+          "hex": "#676b69"
+        },
+        {
+          "name": "Пепельный",
+          "hex": "#b7b9b4"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Прихожая"
+      ],
+      "specifications": {
+        "Тип": "Облицовочная плитка (демо)",
+        "Размер элемента": "600 × 150 мм",
+        "Упаковка": "0,9 м²"
+      },
+      "calculation": {
+        "type": "area",
+        "packAreaM2": 0.9
+      },
+      "images": {
+        "interior": {
+          "path": "assets/comparison/living-after-stone.webp",
+          "expectedPath": "assets/comparison/living-after-stone.webp",
+          "status": "ready",
+          "alt": "Гостиная с акцентной стеной из серого слоистого камня"
+        },
+        "texture": {
+          "path": "assets/products/grey-stone-texture.webp",
+          "expectedPath": "assets/products/grey-stone-texture.webp",
+          "status": "ready",
+          "alt": "Крупный план слоистой облицовки из серого камня"
+        },
+        "additional": [
+          {
+            "path": "assets/products/grey-stone-living-alt.webp",
+            "alt": "Серая каменная стена возле окна",
+            "status": "illustrative"
+          },
+          {
+            "path": "assets/products/grey-stone-living-light.webp",
+            "alt": "Каменная стена в дневном свете",
+            "status": "illustrative"
+          },
+          {
+            "path": "assets/products/grey-stone-hall.webp",
+            "alt": "Каменная облицовка в прихожей",
+            "status": "illustrative"
+          },
+          {
+            "path": "assets/products/grey-stone-living-dark.webp",
+            "alt": "Слоистая каменная стена в тёмном интерьере",
+            "status": "illustrative"
+          },
+          {
+            "path": "assets/products/grey-stone-living-warm.webp",
+            "alt": "Каменная стена с тёплой подсветкой",
+            "status": "illustrative"
+          }
+        ]
+      },
+      "unitLabel": "м²",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "loft-brick",
+      "categoryId": "stone",
+      "name": "Loft Brick",
+      "priceBYN": 69,
+      "unit": "m2",
+      "demo": true,
+      "description": "Фактура тёмного кирпича в стиле лофт.",
+      "colors": [
+        {
+          "name": "Терракота",
+          "hex": "#845143"
+        },
+        {
+          "name": "Тёмный кирпич",
+          "hex": "#624035"
+        },
+        {
+          "name": "Песочный",
+          "hex": "#b29a7e"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Кабинет",
+        "Прихожая"
+      ],
+      "specifications": {
+        "Тип": "Декоративная плитка (демо)",
+        "Размер элемента": "240 × 65 мм",
+        "Упаковка": "0,5 м²"
+      },
+      "calculation": {
+        "type": "area",
+        "packAreaM2": 0.5
+      },
+      "images": {
+        "interior": {
+          "path": "assets/products/loft-brick-interior.webp",
+          "expectedPath": "assets/products/loft-brick-interior.webp",
+          "status": "ready",
+          "alt": "Тёмная кирпичная стена за креслом в лофте"
+        },
+        "texture": {
+          "path": "assets/products/loft-brick-texture.webp",
+          "expectedPath": "assets/products/loft-brick-texture.webp",
+          "status": "ready",
+          "alt": "Крупный план тёмно-красного кирпича и утопленных швов"
+        },
+        "additional": []
+      },
+      "unitLabel": "м²",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "classic",
+      "categoryId": "mouldings",
+      "name": "Classic",
+      "priceBYN": 24,
+      "unit": "linear-m",
+      "demo": true,
+      "description": "Выразительный классический профиль для стеновых рамок.",
+      "colors": [
+        {
+          "name": "Белый",
+          "hex": "#f7f5f0"
+        },
+        {
+          "name": "Молочный",
+          "hex": "#e8dfd0"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Прихожая"
+      ],
+      "specifications": {
+        "Материал": "Полиуретан (демо)",
+        "Профиль": "50 × 18 мм",
+        "Длина планки": "2 м"
+      },
+      "calculation": {
+        "type": "linear",
+        "pieceLengthM": 2
+      },
+      "images": {
+        "interior": {
+          "path": "assets/comparison/hall-after-mouldings.webp",
+          "expectedPath": "assets/comparison/hall-after-mouldings.webp",
+          "status": "ready",
+          "alt": "Прихожая со стеной в классических рамах из молдингов"
+        },
+        "texture": {
+          "path": "assets/products/classic-texture-v2.webp",
+          "expectedPath": "assets/products/classic-texture-v2.webp",
+          "status": "ready",
+          "alt": "Угол классического молдинга с фигурным профилем"
+        },
+        "additional": [
+          {
+            "path": "assets/products/minimal-texture.webp",
+            "alt": "Белый классический профиль при боковом свете",
+            "status": "illustrative"
+          },
+          {
+            "path": "assets/products/classic-styles.webp",
+            "alt": "Сравнение двух типов стеновых профилей",
+            "status": "illustrative"
+          }
+        ]
+      },
+      "unitLabel": "пог. м",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    },
+    {
+      "id": "minimal",
+      "categoryId": "mouldings",
+      "name": "Minimal",
+      "priceBYN": 18,
+      "unit": "linear-m",
+      "demo": true,
+      "description": "Лаконичный прямой профиль для современных композиций.",
+      "colors": [
+        {
+          "name": "Белый",
+          "hex": "#f7f5f0"
+        },
+        {
+          "name": "Бежевый",
+          "hex": "#dfd2bf"
+        },
+        {
+          "name": "Серый",
+          "hex": "#b1ada5"
+        }
+      ],
+      "usage": [
+        "Гостиная",
+        "Спальня",
+        "Прихожая"
+      ],
+      "specifications": {
+        "Материал": "Полиуретан (демо)",
+        "Профиль": "30 × 10 мм",
+        "Длина планки": "2 м"
+      },
+      "calculation": {
+        "type": "linear",
+        "pieceLengthM": 2
+      },
+      "images": {
+        "interior": {
+          "path": "assets/products/minimal-interior.webp",
+          "expectedPath": "assets/products/minimal-interior.webp",
+          "status": "ready",
+          "alt": "Интерьер с лаконичными прямоугольными рамками из молдингов"
+        },
+        "texture": {
+          "path": "assets/products/minimal-texture-v2.webp",
+          "expectedPath": "assets/products/minimal-texture-v2.webp",
+          "status": "ready",
+          "alt": "Прямой угол тонкого белого молдинга"
+        },
+        "additional": []
+      },
+      "unitLabel": "пог. м",
+      "priceNote": "Условная цена; характеристики и расчётные параметры демонстрационные."
+    }
+  ]
+}
