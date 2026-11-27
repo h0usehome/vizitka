@@ -21,3 +21,6 @@ blog/
 /spicy-sauce.html
 /sushi.html
 /weekly-set.html
+
+# Локальные зависимости демо FORM.
+/templates/form/node_modules/
