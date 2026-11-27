@@ -1,1 +1,23 @@
 blog/
+
+# Генерируемые старые адреса демо (build.py)
+/baked-roll.html
+/california.html
+/cheese.html
+/cheese-platter.html
+/fitness-cheese.html
+/flower-subscription.html
+/flowers.html
+/gift-certificate.html
+/giselle.html
+/gouda.html
+/lizavetinsky.html
+/mango-tobiko.html
+/morning-garden.html
+/philadelphia.html
+/plombir.html
+/raclette.html
+/salmon-nigiri.html
+/spicy-sauce.html
+/sushi.html
+/weekly-set.html

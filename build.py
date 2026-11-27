@@ -5,6 +5,7 @@
   posts/*.md  ->  blog/<имя-файла>.html   (страницы статей)
   обновляет списки статей в blog.html и index.html (между метками POSTS-BLOG / POSTS-HOME)
   создаёт sitemap.xml
+  создаёт совместимые перенаправления для старых адресов демо
 
 Файлы, имя которых начинается с «_», пропускаются.
 Начало каждой статьи (front matter):
@@ -27,6 +28,56 @@ ROOT = pathlib.Path(__file__).parent
 TAGS = {"dev": ("Разработка", "tag--dev"), "seo": ("Продвижение", "tag--seo"), "an": ("Аналитика", "tag--both")}
 MONTHS = "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split()
 esc = html.escape
+
+# Старые публичные адреса демо остаются доступными после переноса страниц.
+# Список намеренно фиксированный: новые страницы не создают плоских адресов.
+LEGACY_DEMO_PAGES = {
+    'cheese': ('cheese', 'cheese-platter', 'fitness-cheese', 'gift-certificate',
+               'gouda', 'lizavetinsky', 'raclette'),
+    'flowers': ('flowers', 'flower-subscription', 'giselle', 'morning-garden', 'plombir'),
+    'sushi': ('sushi', 'baked-roll', 'california', 'mango-tobiko', 'philadelphia',
+              'salmon-nigiri', 'weekly-set'),
+}
+REDIRECT_MARKER = '<!-- generated: legacy demo redirect -->'
+
+
+def build_demo_redirects():
+    routes = {}
+    for store, pages in LEGACY_DEMO_PAGES.items():
+        for page in pages:
+            filename = 'index.html' if page == store else page + '.html'
+            routes[page + '.html'] = f'demos/{store}/{filename}'
+    routes['spicy-sauce.html'] = 'demos/sushi/index.html#serving'
+
+    for old, target in routes.items():
+        target_path, _, fragment = target.partition('#')
+        if not (ROOT / target_path).is_file():
+            raise FileNotFoundError(f'Нет страницы для перенаправления {old}: {target_path}')
+        output = ROOT / old
+        if output.exists() and REDIRECT_MARKER not in output.read_text(encoding='utf-8'):
+            raise FileExistsError(f'Перенаправление не должно перезаписывать страницу {old}')
+        destination = json.dumps(target_path)
+        default_hash = json.dumps('#' + fragment if fragment else '')
+        page = f"""<!doctype html>
+{REDIRECT_MARKER}
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="canonical" href="{SITE_URL}/{esc(target)}">
+  <meta http-equiv="refresh" content="0; url={esc(target)}">
+  <title>Страница переехала · OldTrueCompany</title>
+  <script>
+    const destination = new URL({destination}, location.href);
+    destination.search = location.search;
+    destination.hash = location.hash || {default_hash};
+    location.replace(destination.href);
+  </script>
+</head>
+<body><p><a href="{esc(target)}">Перейти к странице</a></p></body>
+</html>
+"""
+        output.write_text(page, encoding='utf-8')
 
 # ---------- Markdown (небольшой, без библиотек) ----------
 def inline(t):
@@ -141,3 +192,4 @@ def build():
 
 if __name__ == '__main__':
     build()
+    build_demo_redirects()
