@@ -1,161 +1,194 @@
-<!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Sushi Bar — демонстрационный сайт OldTrueCompany" name="description"/><title>Sushi Bar · Демо</title><link href="../../img/otc.ico" rel="icon" sizes="any"/><link href="../../demo.css?v=sushi-3" rel="stylesheet"/><script defer="" src="../../demo.js?v=sushi-3"></script></head><body class="sushi" data-store="sushi"><div class="wrap"><header><a class="brand" href="index.html">Sushi Bar</a><nav aria-label="Навигация"><a href="#catalog">Меню</a><a href="#set">Свой сет</a><a href="#delivery">Доставка</a><a href="#serving">Дополнения</a><a href="#weekly">Сет недели</a></nav><button class="btn" data-cart="">Корзина · <span data-count="">0</span></button></header><main>
-<section class="hero sushi-home-hero">
-  <div>
-    <p class="eyebrow">Суши-бар · Минск</p>
-    <h1>Суши,<br>в которых<br>нет лишнего</h1>
-    <p>Лосось, рис по классическому рецепту и четыре вкуса роллов. Выберите любимый вкус или соберите сет на компанию.</p>
-    <div class="buttons"><a class="btn accent" href="#catalog">Открыть меню</a><a class="btn outline" href="#set">Собрать сет</a></div>
-    <p class="demo-note">12:00–22:30 · самовывоз и доставка</p>
-  </div>
-  <figure><img src="../../demo-assets/mango-tobiko-v2.webp" alt="Роллы с золотистым манго и тобико" width="1040" height="1040"><figcaption><a href="mango-tobiko.html">Манго-тобико</a><span>8 шт · 34 р.</span></figcaption></figure>
-</section>
-<section class="section" id="catalog">
-  <h2>Меню</h2>
-  <div class="filters" data-group="catalog" role="group" aria-label="Категория меню"><button class="filter" type="button" aria-pressed="true" data-filter="Все">Все</button><button class="filter" type="button" aria-pressed="false" data-filter="Роллы">Роллы</button><button class="filter" type="button" aria-pressed="false" data-filter="Запечённые">Запечённые</button><button class="filter" type="button" aria-pressed="false" data-filter="Нигири">Нигири</button><button class="filter" type="button" aria-pressed="false" data-filter="Сеты">Сеты</button></div>
-  <div class="grid sushi-menu-grid">
-<article class="item" data-category="Роллы">
-  <a class="sushi-menu-image" href="philadelphia.html" tabindex="-1" aria-hidden="true"><img src="../../demo-assets/philadelphia-v2.webp" alt="" width="1040" height="1040" loading="lazy"></a>
-  <div class="sushi-menu-description">
-    <p class="sushi-menu-portion">Ролл · 8 шт · около 240 г</p>
-    <h3><a href="philadelphia.html">Филадельфия</a></h3>
-    <p>Лосось, сливочный сыр, огурец</p>
-  </div>
-  <div class="item-footer"><strong>32 р.</strong><a class="btn outline" href="philadelphia.html" aria-label="Выбрать Филадельфия">Выбрать</a></div>
-</article>
-<article class="item" data-category="Роллы">
-  <a class="sushi-menu-image" href="california.html" tabindex="-1" aria-hidden="true"><img src="../../demo-assets/california-v2.webp" alt="" width="1040" height="1040" loading="lazy"></a>
-  <div class="sushi-menu-description">
-    <p class="sushi-menu-portion">Ролл · 8 шт · около 230 г</p>
-    <h3><a href="california.html">Калифорния</a></h3>
-    <p>Краб, авокадо, тобико</p>
-  </div>
-  <div class="item-footer"><strong>25 р.</strong><a class="btn outline" href="california.html" aria-label="Выбрать Калифорния">Выбрать</a></div>
-</article>
-<article class="item" data-category="Роллы">
-  <a class="sushi-menu-image" href="mango-tobiko.html" tabindex="-1" aria-hidden="true"><img src="../../demo-assets/mango-tobiko-v2.webp" alt="" width="1040" height="1040" loading="lazy"></a>
-  <div class="sushi-menu-description">
-    <p class="sushi-menu-portion">Ролл · 8 шт · около 250 г</p>
-    <h3><a href="mango-tobiko.html">Манго-тобико</a></h3>
-    <p>Манго, лосось, чёрное тобико, унаги</p>
-  </div>
-  <div class="item-footer"><strong>34 р.</strong><a class="btn outline" href="mango-tobiko.html" aria-label="Выбрать Манго-тобико">Выбрать</a></div>
-</article>
-<article class="item" data-category="Запечённые">
-  <a class="sushi-menu-image" href="baked-roll.html" tabindex="-1" aria-hidden="true"><img src="../../demo-assets/baked-roll-v2.webp" alt="" width="1040" height="1040" loading="lazy"></a>
-  <div class="sushi-menu-description">
-    <p class="sushi-menu-portion">Тёплый ролл · 8 шт · около 270 г</p>
-    <h3><a href="baked-roll.html">Запечённый ролл</a></h3>
-    <p>Лосось, сливочный сыр, запечённая сырная шапка</p>
-  </div>
-  <div class="item-footer"><strong>29 р.</strong><a class="btn outline" href="baked-roll.html" aria-label="Выбрать Запечённый ролл">Выбрать</a></div>
-</article>
-<article class="item" data-category="Нигири">
-  <a class="sushi-menu-image" href="salmon-nigiri.html" tabindex="-1" aria-hidden="true"><img src="../../demo-assets/nigiri-v2.webp" alt="" width="1040" height="1040" loading="lazy"></a>
-  <div class="sushi-menu-description">
-    <p class="sushi-menu-portion">Нигири · 2 шт · около 80 г</p>
-    <h3><a href="salmon-nigiri.html">Нигири с лососем</a></h3>
-    <p>Лосось, рис, рисовый уксус</p>
-  </div>
-  <div class="item-footer"><strong>14 р.</strong><a class="btn outline" href="salmon-nigiri.html" aria-label="Выбрать Нигири с лососем">Выбрать</a></div>
-</article>
-<article class="item" data-category="Сеты">
-  <a class="sushi-menu-image" href="weekly-set.html" tabindex="-1" aria-hidden="true"><img src="../../demo-assets/weekly-set-v2.webp" alt="" width="1040" height="1040" loading="lazy"></a>
-  <div class="sushi-menu-description">
-    <p class="sushi-menu-portion">Ассорти · 16 шт · около 480 г</p>
-    <h3><a href="weekly-set.html">Сет недели</a></h3>
-    <p>Четыре вида роллов, по четыре штуки</p>
-  </div>
-  <div class="item-footer"><strong>48 р.</strong><a class="btn outline" href="weekly-set.html" aria-label="Выбрать Сет недели">Выбрать</a></div>
-</article>
-  </div>
-</section>
-<section class="section split sushi-weekly" id="weekly">
-  <a href="weekly-set.html"><img src="../../demo-assets/weekly-set-v2.webp" alt="Сет с четырьмя видами роллов" width="1040" height="1040" loading="lazy"></a>
-  <div><h2>Сет недели</h2><p>По четыре кусочка Филадельфии, Калифорнии, Манго-тобико и запечённого ролла. Удобно попробовать все вкусы за один заказ.</p>
-  <div class="buttons"><a class="btn accent" href="weekly-set.html">Посмотреть сет · 48 р.</a></div></div>
-</section>
-<section class="section" id="set">
-  <h2>Соберите свой сет</h2>
-  <p>Нажмите на фото, чтобы добавить порцию из восьми штук. Выберите от 4 до 6 порций со скидкой 10%. Роллы можно повторять.</p>
-  <div class="set-workspace">
-    <div class="set-choices" aria-label="Роллы для сета" role="group">
-<button type="button" class="set-choice" data-set-product data-image="../../demo-assets/philadelphia-v2.webp" data-name="Филадельфия" data-price="32" aria-label="Добавить в сет: Филадельфия, 32 р.">
-  <img src="../../demo-assets/philadelphia-v2.webp" alt="" width="1040" height="1040" loading="lazy">
-  <span><strong>Филадельфия</strong><small>32 р. · 8 шт</small></span>
-</button>
-<button type="button" class="set-choice" data-set-product data-image="../../demo-assets/california-v2.webp" data-name="Калифорния" data-price="25" aria-label="Добавить в сет: Калифорния, 25 р.">
-  <img src="../../demo-assets/california-v2.webp" alt="" width="1040" height="1040" loading="lazy">
-  <span><strong>Калифорния</strong><small>25 р. · 8 шт</small></span>
-</button>
-<button type="button" class="set-choice" data-set-product data-image="../../demo-assets/mango-tobiko-v2.webp" data-name="Манго-тобико" data-price="34" aria-label="Добавить в сет: Манго-тобико, 34 р.">
-  <img src="../../demo-assets/mango-tobiko-v2.webp" alt="" width="1040" height="1040" loading="lazy">
-  <span><strong>Манго-тобико</strong><small>34 р. · 8 шт</small></span>
-</button>
-<button type="button" class="set-choice" data-set-product data-image="../../demo-assets/baked-roll-v2.webp" data-name="Запечённый ролл" data-price="29" aria-label="Добавить в сет: Запечённый ролл, 29 р.">
-  <img src="../../demo-assets/baked-roll-v2.webp" alt="" width="1040" height="1040" loading="lazy">
-  <span><strong>Запечённый ролл</strong><small>29 р. · 8 шт</small></span>
-</button>
-    </div>
-    <div class="set-summary">
-      <h3>Ваш сет</h3>
-      <div class="setboard" id="setboard" role="group" aria-label="Выбранные роллы"></div>
-      <p id="set-info" role="status"></p>
-      <button class="btn accent" type="button" id="set-buy" disabled>Добавить сет в корзину</button>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MAKI. — демонстрационный суши-бар OldTrueCompany. Роллы, сеты и суши с доставкой по Минску.">
+  <meta name="theme-color" content="#181511">
+  <title>MAKI. — суши-бар · Минск</title>
+  <link rel="icon" href="../../img/otc.ico" sizes="any">
+  <link rel="stylesheet" href="maki.css">
+  <script type="module" src="maki.mjs"></script>
+  <script type="module" src="mat.mjs"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="demo-bar">
+    <div class="wrap demo-inner">
+      <a href="../../index.html#works">Портфолио OldTrueCompany</a>
+      <span>Демонстрационный магазин</span>
     </div>
   </div>
-</section>
-<section class="section sushi-delivery" id="delivery" aria-labelledby="delivery-title">
-  <div class="sushi-section-intro">
-    <h2 id="delivery-title">Доставка и самовывоз</h2>
-    <p>Готовим роллы после оформления и упаковываем их отдельно от соусов. Выберите удобный способ получения.</p>
-  </div>
-  <div class="delivery-layout">
-    <article class="delivery-card delivery-card-main">
-      <div class="delivery-card-top"><span class="delivery-label">Доставка по Минску</span><strong class="delivery-time">≈ 60 мин</strong></div>
-      <h3>Привезём к вам</h3>
-      <p>Ежедневно с 12:00 до 22:30. Стоимость зависит от зоны и суммы заказа.</p>
-      <div class="delivery-fields">
-        <label for="zone">Зона<select id="zone"><option value="50">Ближняя зона</option><option value="70">Остальной Минск</option></select></label>
-        <label for="delivery-subtotal">Сумма заказа, р.<input id="delivery-subtotal" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Например, 65"></label>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="MAKI., на главную">MAKI<span>.</span></a>
+      <nav aria-label="Основная навигация">
+        <a href="#menu">Меню</a><a href="#offers">Акции</a><a href="#about">О нас</a><a href="#delivery">Доставка</a>
+      </nav>
+      <button class="cart-trigger" type="button" aria-haspopup="dialog" id="open-cart">
+        <span class="bag" aria-hidden="true"></span><span class="cart-label">Корзина</span>
+        <span class="cart-count" id="cart-count">0</span><span class="cart-amount" id="cart-amount">0 BYN</span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Суши-бар · Минск</p>
+        <h1 id="hero-title">Суши в&nbsp;своём <em>ритме.</em></h1>
+        <p class="hero-lead">Классические роллы, горячая темпура и сеты на компанию. Доставка и самовывоз каждый день.</p>
+        <div class="actions">
+          <a class="button primary" href="#menu" data-catalog="rolls">Выбрать роллы</a>
+          <a class="button outline" href="#menu" data-catalog="sets">Сеты</a>
+        </div>
       </div>
-      <div class="delivery-result">
-        <span id="delivery-result" role="status">Бесплатно от 50 р. · до этой суммы — 10 р.</span>
-        <small>Введите сумму, чтобы рассчитать стоимость доставки.</small>
+      <figure class="hero-art">
+        <canvas class="mat-scene hero-mat" data-mat="unroll" aria-hidden="true"></canvas>
+        <img class="hero-food" src="media/hero.webp" alt="Шестнадцать роллов четырёх видов на тёмном керамическом блюде" width="1440" height="737" fetchpriority="high">
+        <figcaption><button type="button" data-product="weekly-set">Сет недели</button><span>16 шт. · 48 BYN</span></figcaption>
+      </figure>
+    </section>
+
+    <div id="catalog" class="menu-anchor" aria-hidden="true"></div>
+    <section class="section wrap catalog" id="menu" aria-labelledby="catalog-title">
+      <div class="scene-heading menu-heading">
+        <div class="section-heading">
+          <h2 id="catalog-title" tabindex="-1">Меню</h2>
+          <p id="catalog-count" role="status"></p>
+        </div>
+        <canvas class="mat-scene" data-mat="wave" aria-hidden="true"></canvas>
       </div>
-    </article>
-    <article class="delivery-card pickup-card">
-      <div class="delivery-card-top"><span class="delivery-label">Самовывоз</span><strong class="delivery-time">0 р.</strong></div>
-      <h3>Заберите сами</h3>
-      <p>Забрать готовый заказ можно ежедневно с 12:00 до 22:30.</p>
-      <ol class="pickup-steps">
-        <li>Выберите роллы или соберите свой сет.</li>
-        <li>Добавьте блюда в корзину.</li>
-        <li>Выберите удобное время получения при оформлении.</li>
-      </ol>
-      <a class="btn outline" href="#catalog">Выбрать блюда</a>
-    </article>
-  </div>
-  <p class="demo-note delivery-note">Условия примерные. В демонстрационной версии заявки и заказы не отправляются.</p>
-</section>
-<section class="section sushi-serving" id="serving" aria-labelledby="serving-title">
-  <div class="sushi-section-intro">
-    <div><h2 id="serving-title">Что идёт к роллам</h2><p>Три классических дополнения подаются отдельно, чтобы каждый мог настроить вкус по себе.</p></div>
-    <span class="serving-included">Входит в комплект</span>
-  </div>
-  <div class="serving-grid">
-    <article class="serving-card">
-      <img src="../../demo-assets/soy-sauce-v3.webp" alt="Соевый соус в керамической пиале" loading="lazy" width="600" height="600">
-      <div class="serving-card-copy"><h3>Соевый соус</h3><p>Солоноватый вкус умами. Слегка обмакните ролл со стороны начинки, чтобы рис не впитал слишком много соуса.</p><span class="serving-meta">Содержит сою и пшеницу</span></div>
-    </article>
-    <article class="serving-card">
-      <img src="../../demo-assets/pickled-ginger-v3.webp" alt="Лепестки маринованного имбиря" loading="lazy" width="600" height="600">
-      <div class="serving-card-copy"><h3>Маринованный имбирь</h3><p>Освежает рецепторы между разными видами суши и помогает почувствовать вкус следующего кусочка.</p><span class="serving-meta">Кисло-сладкий вкус</span></div>
-    </article>
-    <article class="serving-card">
-      <img src="../../demo-assets/wasabi-v3.webp" alt="Зелёная паста васаби в пиале" loading="lazy" width="600" height="600">
-      <div class="serving-card-copy"><h3>Васаби</h3><p>Острая паста с ярким ароматом. Добавляйте понемногу непосредственно к роллу или в соевый соус.</p><span class="serving-meta">Острое дополнение</span></div>
-    </article>
-  </div>
-</section>
-</main><footer><a class="brand" href="index.html">Sushi Bar</a><p>Демонстрационная концепция · Минск<br/>Цены и условия условные, заказ не отправляется.</p><a href="../../index.html#works">Все примеры сайта</a></footer></div><dialog id="cart" aria-labelledby="cart-title"><div class="dialog-head"><h2 id="cart-title">Корзина</h2><button aria-label="Закрыть" class="close">×</button></div><div id="cart-items"></div><p><strong>Итого: <span id="total">0 р.</span></strong></p><button class="btn outline" data-clear="">Очистить корзину</button><p class="demo-note">Это демонстрация. Оплата, отправка заказа и передача данных не предусмотрены.</p></dialog><div class="message" hidden="" id="announce" role="status" style="position:fixed;bottom:12px;right:12px;padding:8px;background:var(--bg);z-index:5"></div></body></html>
+      <div class="filters" id="filters" role="group" aria-label="Раздел меню"></div>
+      <div class="product-grid" id="products"></div>
+      <noscript><p>Включите JavaScript, чтобы посмотреть меню и добавить блюда в корзину.</p></noscript>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap section">
+        <div class="scene-heading">
+          <div>
+            <p class="eyebrow"><span></span> Кухня MAKI.</p>
+            <h2 id="about-title">С чего начинается ролл</h2>
+            <p>Тонкий лист нори, тёплый рис, начинка и одно движение бамбукового коврика.</p>
+          </div>
+          <canvas class="mat-scene" data-mat="roll" aria-hidden="true"></canvas>
+        </div>
+        <div class="ingredient-board">
+          <article><img src="media/nori.webp" alt="" width="480" height="360" loading="lazy"><h3>Нори</h3><p>Тонкий лист с лёгким морским вкусом.</p></article>
+          <article><img src="media/rice.webp" alt="" width="480" height="360" loading="lazy"><h3>Рис</h3><p>Заправляем рисовым уксусом для мягкой кислинки.</p></article>
+          <article><img src="media/salmon.webp" alt="" width="480" height="360" loading="lazy"><h3>Лосось</h3><p>Нарезаем поперёк волокон для нежной текстуры.</p></article>
+          <article><img src="media/avocado.webp" alt="" width="480" height="360" loading="lazy"><h3>Авокадо</h3><p>Спелый авокадо придаёт начинке сливочность.</p></article>
+        </div>
+        <div class="serving" id="serving">
+          <h3>Подаём к роллам</h3>
+          <ul>
+            <li><img src="../../demo-assets/soy-sauce-v3.webp" alt="" width="600" height="600" loading="lazy">Соевый соус</li>
+            <li><img src="../../demo-assets/pickled-ginger-v3.webp" alt="" width="600" height="600" loading="lazy">Маринованный имбирь</li>
+            <li><img src="../../demo-assets/wasabi-v3.webp" alt="" width="600" height="600" loading="lazy">Васаби</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap builder" id="set" aria-labelledby="set-title">
+      <div class="scene-heading">
+        <div>
+          <p class="eyebrow"><span></span> Конструктор</p>
+          <h2 id="set-title">Соберите свой сет</h2>
+          <p>Выберите от 4 до 6 порций по 8 штук. Роллы можно повторять. Скидка на готовый сет — 10%.</p>
+        </div>
+        <canvas class="mat-scene" data-mat="fire" aria-hidden="true"></canvas>
+      </div>
+      <div class="builder-layout">
+        <div class="choices" id="set-choices" role="group" aria-label="Роллы для сета"></div>
+        <div class="set-box">
+          <div class="box-head"><span class="brand" aria-hidden="true">MAKI<span>.</span></span><h3>Ваш сет</h3></div>
+          <div class="box-grid" id="set-slots" role="group" aria-label="Порции в коробке"></div>
+          <div class="set-summary"><span id="set-info" role="status"></span><strong id="set-total">0 BYN</strong></div>
+          <button class="button primary" id="set-buy" type="button" disabled>Добавить сет в корзину</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap offers" id="offers" aria-labelledby="offers-title">
+      <div class="scene-heading">
+        <div>
+          <p class="eyebrow"><span></span> Акции</p>
+          <h2 id="offers-title">Повод собраться</h2>
+        </div>
+        <canvas class="mat-scene" data-mat="tie" aria-hidden="true"></canvas>
+      </div>
+      <div class="offers-grid">
+        <article class="offer offer-weekly" id="weekly">
+          <div><h3>Сет недели</h3><p>Четыре вкуса по четыре кусочка.</p><button class="button light" type="button" data-product="weekly-set">Посмотреть сет · 48 BYN</button></div>
+          <img src="../../demo-assets/weekly-set-v2.webp" alt="" width="1040" height="1040" loading="lazy">
+        </article>
+        <article class="offer offer-custom">
+          <span lang="ja" aria-hidden="true">巻</span>
+          <div><h3>10% на свой сет</h3><p>Скидка при выборе от четырёх порций.</p><a class="button outline" href="#set">Собрать сет</a></div>
+        </article>
+        <article class="offer offer-new">
+          <div><p class="eyebrow">Новинка</p><h3>Лимонад юдзу</h3><button class="button outline" type="button" data-product="yuzu-lemonade">Попробовать · 9 BYN</button></div>
+          <img src="media/yuzu-lemonade.webp" alt="" width="608" height="608" loading="lazy">
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap delivery" id="delivery" aria-labelledby="delivery-title">
+      <div class="scene-heading">
+        <div>
+          <p class="eyebrow"><span></span> Получение заказа</p>
+          <h2 id="delivery-title">Доставка и самовывоз</h2>
+        </div>
+        <canvas class="mat-scene" data-mat="box" aria-hidden="true"></canvas>
+      </div>
+      <div class="delivery-grid">
+        <article>
+          <h3>Доставка по Минску</h3><p>Около 60 минут · минимальный заказ 30 BYN</p>
+          <div class="delivery-fields">
+            <label>Зона доставки<select id="delivery-zone">
+              <option value="50">Ближняя зона</option><option value="70">Остальной Минск</option>
+            </select></label>
+            <label>Сумма заказа, BYN<input id="delivery-subtotal" type="number" min="0" step=".01" inputmode="decimal" placeholder="Например, 65"></label>
+          </div>
+          <p id="delivery-result" role="status">Бесплатно от 50 BYN. При меньшей сумме доставка стоит 10 BYN.</p>
+        </article>
+        <article>
+          <h3>Самовывоз</h3><p>Готовим около 25 минут. Ежедневно с 12:00 до 22:30.</p>
+          <a class="button outline" href="#menu">Выбрать блюда</a>
+        </article>
+      </div>
+      <p class="delivery-note">Условия демонстрационные.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div><a class="brand" href="#top" aria-label="MAKI., к началу страницы">MAKI<span>.</span></a><p>Демонстрационный суши-бар · Минск</p></div>
+      <nav aria-label="Навигация в подвале"><a href="#menu">Меню</a><a href="#offers">Акции</a><a href="#delivery">Доставка</a></nav>
+      <div><p>maki@example.com</p><p>Instagram · Telegram (демо)</p><a href="../../index.html#works">Портфолио OldTrueCompany</a></div>
+    </div>
+  </footer>
+
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="product-title">
+    <button class="close" type="button" data-close aria-label="Закрыть карточку" autofocus>×</button>
+    <div id="product-detail"></div>
+    <p class="dialog-status" id="product-status" role="status"></p>
+  </dialog>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="drawer">
+      <div class="drawer-head"><h2 id="cart-title">Корзина</h2><button class="close" type="button" data-close aria-label="Закрыть корзину" autofocus>×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="drawer-summary">
+        <p class="cart-free" id="cart-free" role="status"></p>
+        <div class="drawer-total"><span>Итого за блюда</span><strong id="cart-total">0 BYN</strong></div>
+        <button class="button primary" id="checkout" type="button" disabled>Оформить заказ</button>
+        <p id="checkout-status" role="status"></p>
+      </div>
+    </div>
+  </dialog>
+  <canvas class="mat-flight" id="mat-flight" aria-hidden="true"></canvas>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
