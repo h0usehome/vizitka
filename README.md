@@ -5,7 +5,6 @@
 
 - `index.html` — главная визитка.
 - `blog/` и `blog.html` — блог.
-- `demos/cheese/` — «Сырная карта» и карточки товаров.
 - `demos/flowers/` — TopCvetok и карточки букетов.
 - `demos/sushi/` — Sushi Bar и меню.
 - `demos/form/` — демо-магазин FORM. и его готовая статическая сборка.

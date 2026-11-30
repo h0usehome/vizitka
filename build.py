@@ -32,8 +32,6 @@ esc = html.escape
 # Старые публичные адреса демо остаются доступными после переноса страниц.
 # Список намеренно фиксированный: новые страницы не создают плоских адресов.
 LEGACY_DEMO_PAGES = {
-    'cheese': ('cheese', 'cheese-platter', 'fitness-cheese', 'gift-certificate',
-               'gouda', 'lizavetinsky', 'raclette'),
     'flowers': ('flowers', 'flower-subscription', 'giselle', 'morning-garden', 'plombir'),
     'sushi': ('sushi', 'baked-roll', 'california', 'mango-tobiko', 'philadelphia',
               'salmon-nigiri', 'weekly-set'),
