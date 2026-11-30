@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Путь посетителя от предложения на сайте до успешной заявки">
+  <rect width="800" height="500" fill="#F5F6FA"/>
+  <!-- Декоративные искры не отвлекают от главного действия. -->
+  <path d="M100 60Q100 86 126 86Q100 86 100 112Q100 86 74 86Q100 86 100 60Z" fill="#FFB020"/>
+  <path d="M700 56Q700 78 722 78Q700 78 700 100Q700 78 678 78Q700 78 700 56Z" fill="#AEBBFF"/>
+  <circle cx="90" cy="421" r="8" fill="#AEBBFF"/>
+  <!-- Экран сайта: предложение, информация, основная кнопка. -->
+  <rect x="58" y="125" width="414" height="270" rx="24" fill="#DDE2F3"/>
+  <rect x="58" y="114" width="414" height="270" rx="24" fill="#FFFFFF" stroke="#0E1220" stroke-width="3"/>
+  <path d="M58 156H472" stroke="#C9CFDD" stroke-width="2"/>
+  <g fill="#AEBBFF">
+    <circle cx="83" cy="135" r="5"/>
+    <circle cx="100" cy="135" r="5"/>
+    <circle cx="117" cy="135" r="5"/>
+  </g>
+  <rect x="84" y="185" width="165" height="14" rx="7" fill="#0E1220"/>
+  <rect x="84" y="210" width="134" height="14" rx="7" fill="#0E1220"/>
+  <rect x="84" y="244" width="164" height="8" rx="4" fill="#C9CFDD"/>
+  <rect x="84" y="261" width="119" height="8" rx="4" fill="#C9CFDD"/>
+  <rect x="278" y="182" width="166" height="114" rx="14" fill="#E1E6FF"/>
+  <path d="M290 283L324 248L348 269L386 226L432 283Z" fill="#AEBBFF"/>
+  <circle cx="404" cy="207" r="11" fill="#FFB020"/>
+  <rect x="84" y="305" width="170" height="50" rx="12" fill="#2D4BFF"/>
+  <rect x="108" y="325" width="92" height="10" rx="5" fill="#FFFFFF"/>
+  <path d="M218 323L229 330L218 337" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Маршрут к выполненному действию и подтверждение. -->
+  <path d="M256 330H485Q516 330 516 299V217Q516 187 546 187H559" fill="none" stroke="#2D4BFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 12"/>
+  <path d="M551 174L564 187L551 200" fill="none" stroke="#2D4BFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="565" y="133" width="176" height="215" rx="22" fill="#DDE2F3"/>
+  <rect x="565" y="122" width="176" height="215" rx="22" fill="#FFFFFF" stroke="#C9CFDD" stroke-width="2"/>
+  <circle cx="653" cy="193" r="43" fill="#DCEFE5"/>
+  <circle cx="653" cy="193" r="32" fill="#2F9E6B"/>
+  <path d="M636 193L648 205L670 182" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="598" y="250" width="110" height="12" rx="6" fill="#0E1220"/>
+  <rect x="612" y="274" width="82" height="8" rx="4" fill="#C9CFDD"/>
+  <rect x="616" y="290" width="74" height="8" rx="4" fill="#C9CFDD"/>
+  <!-- Курсор у основной кнопки. -->
+  <path d="M195 342L195 386L207 375L217 396L230 390L219 369L236 367Z" fill="#FFFFFF" stroke="#0E1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M715 391Q715 411 735 411Q715 411 715 431Q715 411 695 411Q715 411 715 391Z" fill="#2F9E6B"/>
+</svg>
