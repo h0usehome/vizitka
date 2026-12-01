@@ -2,6 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://h0usehome.github.io/vizitka/</loc></url>
   <url><loc>https://h0usehome.github.io/vizitka/blog.html</loc></url>
+  <url><loc>https://h0usehome.github.io/vizitka/services/automation.html</loc></url>
+  <url><loc>https://h0usehome.github.io/vizitka/services/development.html</loc></url>
+  <url><loc>https://h0usehome.github.io/vizitka/services/seo.html</loc></url>
+  <url><loc>https://h0usehome.github.io/vizitka/blog/konversiya-sajta-vazhnee-animacii.html</loc></url>
+  <url><loc>https://h0usehome.github.io/vizitka/blog/adaptivnyj-dizajn-sajta.html</loc></url>
   <url><loc>https://h0usehome.github.io/vizitka/blog/core-web-vitals.html</loc></url>
   <url><loc>https://h0usehome.github.io/vizitka/blog/li-v-seo.html</loc></url>
 </urlset>

@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="ru" data-palette="indigo">
+<html lang="ru" data-palette="otc">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{title}} | OldTrueCompany</title>
 <link rel="canonical" href="{{canonical}}">
 <meta name="description" content="{{description}}">
-<meta name="theme-color" content="#F5F6FA">
+<meta name="theme-color" content="#F0EDE7">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{description}}">
@@ -22,6 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{root}}style.css">
+<link rel="stylesheet" href="{{root}}services.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -35,7 +36,15 @@
       <span class="logo__text">OldTrueCompany</span>
     </a>
     <nav class="nav" id="nav" aria-label="Разделы сайта">
-      <a href="{{root}}index.html#services">Услуги</a>
+      <details class="nav-services">
+        <summary>Услуги</summary>
+        <div class="nav-services__panel">
+          <a href="{{root}}index.html#services">Все направления</a>
+          <a href="{{root}}services/development.html">Разработка сайтов</a>
+          <a href="{{root}}services/seo.html">SEO и продвижение</a>
+          <a href="{{root}}services/automation.html">Автоматизация бизнеса</a>
+        </div>
+      </details>
       <a href="{{root}}index.html#about">О нас</a>
       <a href="{{root}}index.html#compare">Какой сайт нужен</a>
       <a href="{{root}}index.html#works">Примеры</a>

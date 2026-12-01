@@ -19,6 +19,38 @@
     window.addEventListener('resize', function () { if (window.innerWidth > 820) { setMenu(false); } });
   }
 
+  /* Меню направлений: закрываем при выборе, клике вне меню или Escape. */
+  var serviceNav = doc.querySelector('.nav-services');
+  if (serviceNav) {
+    serviceNav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) { serviceNav.open = false; }
+    });
+    doc.addEventListener('click', function (e) {
+      if (!serviceNav.contains(e.target)) { serviceNav.open = false; }
+    });
+    doc.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && serviceNav.open) {
+        serviceNav.open = false;
+        serviceNav.querySelector('summary').focus();
+      }
+    });
+  }
+
+  var portfolioButtons = doc.querySelectorAll('[data-portfolio]');
+  var portfolioPanels = doc.querySelectorAll('[data-portfolio-panel]');
+  portfolioButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var category = button.dataset.portfolio;
+      portfolioButtons.forEach(function (other) {
+        other.setAttribute('aria-pressed', String(other === button));
+      });
+      portfolioPanels.forEach(function (panel) {
+        panel.hidden = panel.dataset.portfolioPanel !== category;
+      });
+      window.dispatchEvent(new Event('resize'));
+    });
+  });
+
   /* Палитра по ссылке для примерки: ?palette=forest | violet | ochre | indigo */
   var m = /[?&]palette=(indigo|forest|violet|ochre)/.exec(location.search);
   if (m) { root.setAttribute('data-palette', m[1]); }
@@ -315,7 +347,7 @@
       fetch(LEAD_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: name, phone: phone.value, website: doc.getElementById('userSite').value, page: location.href })
+        body: JSON.stringify({ name: name, phone: phone.value, website: doc.getElementById('userSite').value, page: location.href, service: doc.body.dataset.service || "" })
       }).then(function (r) {
         if (!r.ok) { throw new Error(r.status); }
         say('Спасибо! Заявка отправлена, мы перезвоним в течение дня.', 'ok');

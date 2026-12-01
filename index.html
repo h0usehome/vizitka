@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="ru" data-palette="indigo">
+<html lang="ru" data-palette="otc">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OldTrueCompany: коммерческие сайты и их продвижение</title>
-<meta name="description" content="Создаём коммерческие сайты и продвигаем их в поиске. Один отвечает за разработку, другой за трафик: заявки приходят с первого месяца.">
-<meta name="theme-color" content="#F5F6FA">
+<title>OldTrueCompany — цифровые решения для бизнеса</title>
+<meta name="description" content="Разрабатываем сайты, помогаем продвигаться в поиске и автоматизируем процессы бизнеса. Обсудим задачу и подберём решение.">
+<meta name="theme-color" content="#F0EDE7">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://h0usehome.github.io/vizitka/">
-<meta property="og:title" content="OldTrueCompany: коммерческие сайты и их продвижение">
-<meta property="og:description" content="Разрабатываем сайты, которые приводят клиентов, и продвигаем их в поиске.">
+<meta property="og:title" content="OldTrueCompany — цифровые решения для бизнеса">
+<meta property="og:description" content="Разработка сайтов, SEO и продвижение, автоматизация бизнеса.">
 <meta property="og:site_name" content="OldTrueCompany">
 <meta property="og:image" content="https://h0usehome.github.io/vizitka/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -24,6 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="services.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -37,7 +38,15 @@
       <span class="logo__text">OldTrueCompany</span>
     </a>
     <nav class="nav" id="nav" aria-label="Разделы сайта">
-      <a href="#services">Услуги</a>
+      <details class="nav-services">
+        <summary>Услуги</summary>
+        <div class="nav-services__panel">
+          <a href="index.html#services">Все направления</a>
+          <a href="services/development.html">Разработка сайтов</a>
+          <a href="services/seo.html">SEO и продвижение</a>
+          <a href="services/automation.html">Автоматизация бизнеса</a>
+        </div>
+      </details>
       <a href="#about">О нас</a>
       <a href="#compare">Какой сайт нужен</a>
       <a href="#process">Как работаем</a>
@@ -58,9 +67,9 @@
 <section class="hero">
   <div class="wrap hero__in">
     <div class="hero__text">
-      <p class="eyebrow">Разработка + продвижение</p>
-      <h1>Сайты, которые <span class="hl">приводят клиентов</span>, а не просто существуют</h1>
-      <p class="lead">Мы вдвоём закрываем весь путь: один делает сайт, который понятно продаёт, другой приводит на него людей из поиска и рекламы.</p>
+      <p class="eyebrow">Студия цифровых решений</p>
+      <h1>Помогаем бизнесу работать эффективнее</h1>
+      <p class="lead">Создаём сайты, помогаем клиентам найти ваш бизнес и автоматизируем повторяющиеся процессы.</p>
       <div class="hero__btns">
         <a class="btn" href="#contact" data-modal>Связаться с нами</a>
         <a class="btn btn--ghost" href="#works">Посмотреть примеры</a>
@@ -70,220 +79,51 @@
 </section>
 
 <!-- ============ 1. Наши услуги ============ -->
-<section class="section" id="services">
-  <div class="wrap">
-    <header class="section__head">
-      <p class="eyebrow">Наши услуги</p>
-      <h2>Всё, чтобы сайт начал приносить заявки</h2>
-      <p class="lead">Найдем ответ на любой из ваших запросов. Предлагаем как одиночные, так и комплексные решения: от лендинга до контекстной рекламы.</p>
+<section class="section services-section" id="services">
+  <div class="wrap services-wrap">
+    <header class="services-heading">
+      <h2>Цифровые решения для бизнеса<span aria-hidden="true">.</span></h2>
+      <p class="lead">Разрабатываем, продвигаем и автоматизируем, чтобы ваш бизнес работал эффективнее.</p>
     </header>
-
-    <div class="cards">
-      <article class="card" id="svc-landing">
-        <span class="tag tag--dev">Разработка</span>
-        <h3>Сайт-визитка / лендинг</h3>
-        <p>Одностраничный сайт, который объясняет, что вы продаёте, и подводит клиента к звонку или заявке.</p>
-        <div class="card__foot">
-          <button class="card__more" type="button" aria-expanded="false" aria-controls="svc-landing-details">Подробнее</button>
-          <p class="card__price">от 150$</p>
-        </div>
-        <div class="card__details" id="svc-landing-details">
-          <div class="card__cols">
-            <div class="card__col">
-              <h4>Что входит</h4>
-              <ul class="card__list card__list--inc">
-                <li>Прототип и дизайн под ваш бренд</li>
-                <li>Адаптивная вёрстка: телефон, планшет, компьютер</li>
-                <li>Продающие тексты, до 6 блоков</li>
-                <li>Форма заявки с отправкой в Telegram</li>
-                <li>Подключение домена и хостинга</li>
-              </ul>
-            </div>
-            <div class="card__col">
-              <h4>Что можно добавить</h4>
-              <ul class="card__list card__list--add">
-                <li><span>Калькулятор стоимости</span></li>
-                <li><span>Онлайн-запись / бронирование</span></li>
-                <li><span>Вторая языковая версия</span></li>
-                <li><span>Анимации и интерактив</span></li>
-              </ul>
-            </div>
-          </div>
-          <a class="btn card__cta" href="#contact" data-modal>Связаться с нами</a>
-        </div>
-        <button class="card__close" type="button" aria-label="Свернуть">×</button>
-      </article>
-      <article class="card" id="svc-catalog">
-        <span class="tag tag--dev">Разработка</span>
-        <h3>Интернет-каталог</h3>
-        <p>Уникальные карточки товаров, форма заявки, оплата и доставка. Товары вы добавляете сами, без программиста.</p>
-        <div class="card__foot">
-          <button class="card__more" type="button" aria-expanded="false" aria-controls="svc-catalog-details">Подробнее</button>
-          <p class="card__price">от 400$</p>
-        </div>
-        <div class="card__details" id="svc-catalog-details">
-          <div class="card__cols">
-            <div class="card__col">
-              <h4>Что входит</h4>
-              <ul class="card__list card__list--inc">
-                <li>До 100 товаров с фильтрами и поиском</li>
-                <li>Корзина и оформление заказа</li>
-                <li>Онлайн-оплата картой</li>
-                <li>Расчёт стоимости доставки</li>
-                <li>Обучение работе с сайтом</li>
-              </ul>
-            </div>
-            <div class="card__col">
-              <h4>Что можно добавить</h4>
-              <ul class="card__list card__list--add">
-                <li><span>Импорт товаров из Excel или 1С</span></li>
-                <li><span>Личный кабинет покупателя</span></li>
-                <li><span>Интеграция с CRM</span></li>
-                <li><span>Генерация фотокарточек</span></li>
-              </ul>
-            </div>
-          </div>
-          <a class="btn card__cta" href="#contact" data-modal>Связаться с нами</a>
-        </div>
-        <button class="card__close" type="button" aria-label="Свернуть">×</button>
-      </article>
-      <article class="card" id="svc-corporate">
-        <span class="tag tag--dev">Разработка</span>
-        <h3>Корпоративный сайт</h3>
-        <p>Несколько разделов, услуги, блог, раздел «Частые вопросы». Удобно и вам, и клиентам.</p>
-        <div class="card__foot">
-          <button class="card__more" type="button" aria-expanded="false" aria-controls="svc-corporate-details">Подробнее</button>
-          <p class="card__price">Индивидуально</p>
-        </div>
-        <div class="card__details" id="svc-corporate-details">
-          <div class="card__cols">
-            <div class="card__col">
-              <h4>Что входит</h4>
-              <ul class="card__list card__list--inc">
-                <li>До 10 разделов и страниц услуг</li>
-                <li>Блог и раздел «Частые вопросы»</li>
-                <li>Карта, контакты, формы заявок</li>
-                <li>Индивидуальный дизайн</li>
-                <li>Аналитика и цели в Метрике</li>
-                <li>Базовая SEO-настройка</li>
-              </ul>
-            </div>
-            <div class="card__col">
-              <h4>Что можно добавить</h4>
-              <ul class="card__list card__list--add">
-                <li><span>Личный кабинет клиента</span></li>
-                <li><span>Многоязычность</span></li>
-                <li><span>Раздел вакансий</span></li>
-                <li><span>Интеграция с CRM</span></li>
-              </ul>
-            </div>
-          </div>
-          <a class="btn card__cta" href="#contact" data-modal>Связаться с нами</a>
-        </div>
-        <button class="card__close" type="button" aria-label="Свернуть">×</button>
-      </article>
-      <article class="card" id="svc-seo">
-        <span class="tag tag--seo">Продвижение</span>
-        <h3>SEO: выход в поиск</h3>
-        <p>Настраиваем и заполняем сайт так, чтобы вас находили в популярных поисковых сетях как Google и Яндекс.</p>
-        <div class="card__foot">
-          <button class="card__more" type="button" aria-expanded="false" aria-controls="svc-seo-details">Подробнее</button>
-          <p class="card__price">от 150$ <span class="period">в месяц</span></p>
-        </div>
-        <div class="card__details" id="svc-seo-details">
-          <div class="card__cols">
-            <div class="card__col">
-              <h4>Что входит</h4>
-              <ul class="card__list card__list--inc">
-                <li>Технический аудит сайта</li>
-                <li>Сбор семантического ядра</li>
-                <li>Оптимизация структуры и мета-тегов</li>
-                <li>Яндекс Бизнес и Google Business Profile</li>
-                <li>Две статьи в блог в месяц</li>
-                <li>Ежемесячный отчёт по позициям и трафику</li>
-              </ul>
-            </div>
-            <div class="card__col">
-              <h4>Что можно добавить</h4>
-              <ul class="card__list card__list--add">
-                <li><span>Дополнительная статья</span></li>
-                <li><span>Ссылочное продвижение</span></li>
-                <li><span>Продвижение в картах</span></li>
-                <li><span>Работа с отзывами</span></li>
-              </ul>
-            </div>
-          </div>
-          <a class="btn card__cta" href="#contact" data-modal>Связаться с нами</a>
-        </div>
-        <button class="card__close" type="button" aria-label="Свернуть">×</button>
-      </article>
-      <article class="card" id="svc-ads">
-        <span class="tag tag--seo">Продвижение</span>
-        <h3>Контекстная реклама</h3>
-        <p>Создаём рекламные объявления в поисковиках, которые дают реальные заявки уже в первые недели. Собираем статистику и следим за расходами.</p>
-        <div class="card__foot">
-          <button class="card__more" type="button" aria-expanded="false" aria-controls="svc-ads-details">Подробнее</button>
-          <p class="card__price">от 150$ <span class="period">в месяц</span></p>
-        </div>
-        <div class="card__details" id="svc-ads-details">
-          <div class="card__cols">
-            <div class="card__col">
-              <h4>Что входит</h4>
-              <ul class="card__list card__list--inc">
-                <li>Настройка Яндекс Директ или Google Ads</li>
-                <li>Подбор ключевых и минус-слов</li>
-                <li>Тексты объявлений</li>
-                <li>Настройка целей и аналитики</li>
-                <li>Еженедельная оптимизация ставок</li>
-                <li>Отчёт о расходах и заявках</li>
-              </ul>
-            </div>
-            <div class="card__col">
-              <h4>Что можно добавить</h4>
-              <ul class="card__list card__list--add">
-                <li><span>Вторая рекламная площадка</span></li>
-                <li><span>Ретаргетинг</span></li>
-                <li><span>Посадочная страница под рекламу</span></li>
-                <li><span>A/B-тесты объявлений</span></li>
-              </ul>
-            </div>
-          </div>
-          <a class="btn card__cta" href="#contact" data-modal>Связаться с нами</a>
-        </div>
-        <button class="card__close" type="button" aria-label="Свернуть">×</button>
-      </article>
-      <article class="card" id="svc-support">
-        <span class="tag tag--dev">Разработка</span>
-        <h3>Техническая доработка</h3>
-        <p>Разрабатываем плагины, модули и Telegram-ботов, подключаем CRM и исправляем ошибки на сайте.</p>
-        <div class="card__foot">
-          <button class="card__more" type="button" aria-expanded="false" aria-controls="svc-support-details">Подробнее</button>
-          <p class="card__price">от 50$</p>
-        </div>
-        <div class="card__details" id="svc-support-details">
-          <div class="card__cols">
-            <div class="card__col">
-              <h4>С чем поможем</h4>
-              <ul class="card__list card__list--inc">
-                <li>Разработка новых плагинов и модулей для сайта</li>
-                <li>Создание Telegram-ботов для заявок и уведомлений</li>
-                <li>Интеграция с CRM: передача заявок и заказов с сайта</li>
-                <li>Диагностика и устранение технических ошибок</li>
-              </ul>
-            </div>
-            <div class="card__col">
-              <h4>Другие задачи</h4>
-              <ul class="card__list card__list--add">
-                <li><span>Доработка форм, каталога и оформления заказа</span></li>
-                <li><span>Подключение оплаты, доставки и других сервисов</span></li>
-                <li><span>Ускорение загрузки сайта</span></li>
-              </ul>
-            </div>
-          </div>
-          <a class="btn card__cta" href="#contact" data-modal>Связаться с нами</a>
-        </div>
-        <button class="card__close" type="button" aria-label="Свернуть">×</button>
-      </article>
+    <div class="services-bento">
+<a id="svc-landing" class="service-tile service-tile--development" href="services/development.html">
+    <div class="service-tile__main">
+      <img class="service-tile__image" src="img/services-development.webp" width="720" height="720" alt="Ноутбук с каталогом мебели и полупрозрачными элементами сайта" loading="lazy">
+      <div class="service-tile__copy">
+        <h3>Разработка сайтов</h3>
+        <p>Создаём сайты, которые помогают продавать и развивать ваш бизнес.</p>
+      </div>
+      <span class="service-tile__arrow" aria-hidden="true">↗</span>
+    </div>
+    <ul class="service-tile__features"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h3l3 12h12l3-9H6"/><circle cx="9" cy="21" r="1.5"/><circle cx="19" cy="21" r="1.5"/></svg><span id="svc-catalog">Интернет-магазины</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="13" rx="1.5"/><path d="M12 16v4m-5 0h10"/></svg><span id="svc-corporate">Корпоративные сайты</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg><span>Лендинги</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 16 12-12 4 4L8 20l-5 1 1-5Zm10-10 4 4"/></svg><span id="svc-support">Редизайн и доработка</span></li></ul>
+  </a>
+<a id="svc-seo" class="service-tile service-tile--seo" href="services/seo.html">
+    <div class="service-tile__main">
+      <img class="service-tile__image" src="img/services-seo.webp" width="720" height="720" alt="Торговая точка, выделенная поисковой строкой и маркером на карте" loading="lazy">
+      <div class="service-tile__copy">
+        <h3>SEO и продвижение</h3>
+        <p>Помогаем бизнесу привлекать целевых клиентов из поиска и других каналов.</p>
+      </div>
+      <span class="service-tile__arrow" aria-hidden="true">↗</span>
+    </div>
+    <ul class="service-tile__features"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>SEO-аудит</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V12h3v9m4 0V8h3v13m4 0V3h3v18"/></svg><span>Продвижение в поиске</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 5 0 11-5v14l-11-5H3Zm5 4 2 6m10-13h2m-2 10h2"/></svg><span id="svc-ads">Настройка рекламы</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9h9M9 3a9 9 0 1 0 12 12"/><path d="M15 2a8 8 0 0 1 7 7h-7Z"/></svg><span>Аналитика</span></li></ul>
+  </a>
+<a class="service-tile service-tile--automation" href="services/automation.html">
+    <div class="service-tile__main">
+      <img class="service-tile__image" src="img/services-automation.webp" width="720" height="720" alt="Девушка рисует схему автоматизации, над которой появляются цифровые интерфейсы" loading="lazy">
+      <div class="service-tile__copy">
+        <h3>Автоматизация бизнеса</h3>
+        <p>Разрабатываем индивидуальные решения, которые экономят время и упрощают процессы.</p>
+      </div>
+      <span class="service-tile__arrow" aria-hidden="true">↗</span>
+    </div>
+    <ul class="service-tile__features"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9h5a3 3 0 1 1 6 0h7v5a3 3 0 1 0 0 6v1h-6a3 3 0 0 0-6 0Z"/></svg><span>Разработка плагинов</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 10 20-7-7 19-4-9-9-3Zm9 3L22 3"/></svg><span>Telegram-боты</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg><span>Telegram Mini Apps</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v5m10-5v5M5 8h14v3a7 7 0 0 1-14 0Zm7 10v4"/></svg><span>Интеграция сервисов</span></li></ul>
+  </a>
+    </div>
+    <div class="services-inquiry">
+      <h3>Есть нестандартная задача?</h3>
+      <p>Подберём решение под ваш бизнес.</p>
+      <a class="btn" href="#contact" data-modal>Обсудить проект <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </section>
@@ -293,8 +133,8 @@
   <div class="wrap">
     <header class="section__head">
       <p class="eyebrow">О нас</p>
-      <h2>Двое, у каждого своя задача</h2>
-      <p class="lead">Вам не нужно искать разработчика, потом отдельно маркетолога и объяснять каждому задачу. Мы работаем вместе и вместе отвечаем за результат.</p>
+      <h2>Команда, которая понимает ваш бизнес</h2>
+      <p class="lead">Работаем вместе над разработкой, продвижением и автоматизацией. Обсуждаем задачи бизнеса, объясняем решения и согласуем следующий шаг.</p>
     </header>
 
     <div class="people">
@@ -327,9 +167,9 @@
     </div>
 
     <ul class="facts">
-      <li><b>Полноценная команда</b><span>сайт и продвижение в одном месте, без пересылки задач</span></li>
+      <li><b>Полноценная команда</b><span>разработка, продвижение и автоматизация в одном месте</span></li>
       <li><b>Просто и понятно</b><span>найдём общий язык и объясним, что делаем и зачем</span></li>
-      <li><b>Отчёты</b><span>показываем, как работает ваша реклама в цифрах</span></li>
+      <li><b>Отчёты</b><span>согласуем показатели и показываем результаты работы</span></li>
     </ul>
   </div>
 </section>
@@ -415,10 +255,17 @@
   <div class="wrap">
     <header class="section__head">
       <p class="eyebrow">Примеры</p>
-      <h2>Какие сайты будут у наших клиентов</h2>
-      <p class="lead">Это концепты: так может выглядеть сайт в разных нишах. Под каждый проект дизайн и тексты делаем с нуля, без шаблонов.</p>
+      <h2>Проекты и демонстрационные концепты</h2>
+      <p class="lead">Выберите направление. Демонстрационные сайты показывают подход к разработке и функциональности; реальные клиентские результаты публикуем после подтверждения.</p>
     </header>
 
+    <div class="portfolio-tabs" role="group" aria-label="Направления портфолио">
+      <button type="button" data-portfolio="development" aria-pressed="true">Разработка сайтов</button>
+      <button type="button" data-portfolio="seo" aria-pressed="false">SEO и продвижение</button>
+      <button type="button" data-portfolio="automation" aria-pressed="false">Автоматизация бизнеса</button>
+    </div>
+    <div class="portfolio-panel" data-portfolio-panel="development">
+      <p class="portfolio-note">Демонстрационные концепты · разработка сайтов</p>
     <div class="slider-wrapper">
       <button class="slider-btn prev-btn" type="button" aria-label="Предыдущий пример">❮</button>
 
@@ -459,6 +306,13 @@
       </div>
 
       <button class="slider-btn next-btn" type="button" aria-label="Следующий пример">❯</button>
+    </div>
+    </div>
+    <div class="portfolio-panel portfolio-panel--info" data-portfolio-panel="seo" hidden>
+      <h3>SEO и продвижение</h3><p>Подтверждённые клиентские кейсы пока не опубликованы. Познакомьтесь с подходом к аудиту, продвижению и аналитике.</p><a class="btn btn--ghost" href="services/seo.html">Смотреть направление</a>
+    </div>
+    <div class="portfolio-panel portfolio-panel--info" data-portfolio-panel="automation" hidden>
+      <h3>Автоматизация бизнеса</h3><p>Демонстрационные сценарии: автоматизация каталога, приём заявок и электронное меню. Они показывают возможности, а не результаты клиентских проектов.</p><a class="btn btn--ghost" href="services/automation.html#examples">Смотреть сценарии</a>
     </div>
   </div>
 </section>
@@ -517,8 +371,9 @@
     </header>
     <div class="posts">
 <!-- POSTS-HOME:START -->
+<article class="post" data-cat="dev"><a class="post__a" href="blog/konversiya-sajta-vazhnee-animacii.html"><img class="post__cover" src="img/konversiya-sajta-cover.svg" alt="" loading="lazy"><span class="tag tag--dev">Разработка</span><h3>Конверсия сайта: почему целевое действие важнее анимации</h3><p class="post__meta">30 ноября 2026 · 7 мин</p></a></article>
+<article class="post" data-cat="dev"><a class="post__a" href="blog/adaptivnyj-dizajn-sajta.html"><img class="post__cover" src="img/adaptivnyj-dizajn-cover.webp" alt="" loading="lazy"><span class="tag tag--dev">Разработка</span><h3>Почему адаптация сайта под разные устройства так важна для бизнеса</h3><p class="post__meta">24 ноября 2026 · 3 мин</p></a></article>
 <article class="post" data-cat="dev"><a class="post__a" href="blog/core-web-vitals.html"><img class="post__cover" src="img/core-web-vitals-cover.svg" alt="" loading="lazy"><span class="tag tag--dev">Разработка</span><h3>Скорость сайта и заявки: что такое Core Web Vitals</h3><p class="post__meta">11 ноября 2026 · 2 мин</p></a></article>
-<article class="post" data-cat="seo"><a class="post__a" href="blog/li-v-seo.html"><img class="post__cover" src="img/ii-seo-cover.svg" alt="" loading="lazy"><span class="tag tag--seo">Продвижение</span><h3>ИИ в SEO: что отдать нейросети, а что нельзя</h3><p class="post__meta">11 ноября 2026 · 4 мин</p></a></article>
 <!-- POSTS-HOME:END -->
     </div>
     <p class="more"><a class="btn btn--ghost" href="blog.html">Все статьи</a></p>
@@ -537,7 +392,7 @@
     <div class="faq__list">
       <details class="qa">
         <summary>Сколько стоит сайт?</summary>
-        <div class="qa__a"><p>Зависит от задачи: визитка и лендинг стоят дешевле, интернет-каталог дороже. Ориентиры: визитка от 150$, каталог от 300$. Точную стоимость называем после короткого разговора, фиксируем её и не меняем по ходу работы.</p></div>
+        <div class="qa__a"><p>Стоимость зависит от объёма, функциональности и исходных материалов. Обсудим задачу, согласуем состав работ и стоимость до начала разработки.</p></div>
       </details>
       <details class="qa">
         <summary>Как быстро будет готов сайт?</summary>
@@ -598,7 +453,7 @@
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type": "Question", "name": "Сколько стоит сайт?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от задачи: визитка и лендинг стоят дешевле, интернет-каталог дороже. Ориентиры: визитка от 150$, каталог от 300$. Точную стоимость называем после короткого разговора, фиксируем её и не меняем по ходу работы."}},
+{"@type": "Question", "name": "Сколько стоит сайт?", "acceptedAnswer": {"@type": "Answer", "text": "Стоимость зависит от объёма, функциональности и исходных материалов. Обсудим задачу, согласуем состав работ и стоимость до начала разработки."}},
 {"@type": "Question", "name": "Как быстро будет готов сайт?", "acceptedAnswer": {"@type": "Answer", "text": "Лендинг обычно от 1 недели, интернет-каталог от 3 недель. Срок зависит от того, как быстро вы присылаете все необходимые материалы. Мы заранее даём список, что нужно подготовить."}},
 {"@type": "Question", "name": "Что нужно от меня для начала работы?", "acceptedAnswer": {"@type": "Answer", "text": "Рассказать о бизнесе и клиентах, прислать логотип и фотографии, если они есть, если нет, то мы можем создать их. Тексты мы пишем сами. Остальное берём на себя: домен, хостинг, настройку и запуск."}},
 {"@type": "Question", "name": "Когда после запуска начнут приходить клиенты?", "acceptedAnswer": {"@type": "Answer", "text": "Реклама даёт первые обращения в течение нескольких недель. Поисковое продвижение (SEO) работает дольше: заметный рост обычно через 2-3 месяца, но он накапливается и держится дольше рекламы. Обещать конкретное число заявок честно нельзя, но мы показываем цифры в отчётах каждый месяц."}},

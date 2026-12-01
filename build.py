@@ -25,7 +25,7 @@ SITE_URL = "https://h0usehome.github.io/vizitka"   # адрес сайта бе�
 STUDIO = "OldTrueCompany"
 HOME_COUNT = 3                                          # сколько статей на главной
 ROOT = pathlib.Path(__file__).parent
-TAGS = {"dev": ("Разработка", "tag--dev"), "seo": ("Продвижение", "tag--seo"), "an": ("Аналитика", "tag--both")}
+TAGS = {"dev": ("Разработка", "tag--dev"), "seo": ("Продвижение", "tag--seo"), "an": ("Аналитика", "tag--both"), "automation": ("Автоматизация", "tag--automation")}
 MONTHS = "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split()
 esc = html.escape
 
@@ -167,6 +167,7 @@ def build():
     out = ROOT / 'blog'; out.mkdir(exist_ok=True)
     for old in out.glob('*.html'): old.unlink()
     urls = [SITE_URL + '/', SITE_URL + '/blog.html']
+    urls.extend(f"{SITE_URL}/services/{page.name}" for page in sorted((ROOT / "services").glob("*.html")))
     for p in posts:
         if p['soon']: continue
         name, cls = TAGS.get(p['tag'], TAGS['dev'])
