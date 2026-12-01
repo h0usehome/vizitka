@@ -36,21 +36,6 @@
     });
   }
 
-  var portfolioButtons = doc.querySelectorAll('[data-portfolio]');
-  var portfolioPanels = doc.querySelectorAll('[data-portfolio-panel]');
-  portfolioButtons.forEach(function (button) {
-    button.addEventListener('click', function () {
-      var category = button.dataset.portfolio;
-      portfolioButtons.forEach(function (other) {
-        other.setAttribute('aria-pressed', String(other === button));
-      });
-      portfolioPanels.forEach(function (panel) {
-        panel.hidden = panel.dataset.portfolioPanel !== category;
-      });
-      window.dispatchEvent(new Event('resize'));
-    });
-  });
-
   /* Палитра по ссылке для примерки: ?palette=forest | violet | ochre | indigo */
   var m = /[?&]palette=(indigo|forest|violet|ochre)/.exec(location.search);
   if (m) { root.setAttribute('data-palette', m[1]); }
