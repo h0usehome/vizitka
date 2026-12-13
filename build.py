@@ -14,7 +14,8 @@
   date: 2026-11-11
   tag: dev          (dev = Разработка, seo = Продвижение, an = Аналитика)
   description: Одно-два предложения для поиска и превью
-  cover: img/cover.jpg   (необязательно, иначе серая заглушка)
+  cover: img/cover.jpg   (необязательно, обложка карточки и статьи)
+  cover_alt: Описание изображения на странице статьи (необязательно)
   soon: true             (необязательно: карточка «Скоро» без страницы)
   draft: true            (необязательно: статья не публикуется)
   ---
@@ -175,10 +176,14 @@ def build():
         ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": p['title'],
                          "description": p['description'], "datePublished": p['dt'].isoformat() if p['dt'] else None,
                          "mainEntityOfPage": url, "author": {"@type": "Organization", "name": STUDIO}}, ensure_ascii=False)
+        cover = ''
+        if p.get('cover'):
+            cover = (f'<img class="article__cover" src="{{{{root}}}}{esc(p["cover"])}" '
+                     f'alt="{esc(p.get("cover_alt", ""))}">')
         page = tpl
         for k, v in {'title': esc(p['title']), 'description': esc(p['description']), 'canonical': url,
                      'tagname': name, 'tagcls': cls, 'date': fdate(p['dt']) if p['dt'] else '', 'min': str(p['min']),
-                     'jsonld': ld, 'content': md(p['body'])}.items():
+                     'jsonld': ld, 'cover': cover, 'content': md(p['body'])}.items():
             page = page.replace('{{' + k + '}}', v)
         page = page.replace('{{root}}', '../')
         (out / f'{p["slug"]}.html').write_text(page, encoding='utf-8')
